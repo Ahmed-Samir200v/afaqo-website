@@ -45,7 +45,7 @@ export function getMotionPreference(): MotionPreference {
   const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
   const systemPrefersReducedMotion = mq.matches;
   const isExplicitReducedMotion = isExplicitReducedMotionRequested();
-  const isForcedMotion = isForceMotionRequested();
+  const isForcedMotion = isForceMotionRequested() || !isExplicitReducedMotion;
   const shouldReduceMotion = isExplicitReducedMotion || (systemPrefersReducedMotion && !isForcedMotion);
 
   return {
