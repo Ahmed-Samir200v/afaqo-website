@@ -96,3 +96,15 @@ export function collectApprovedProjectImages(
   return list;
 }
 
+/** True when the experience section has at least one approved asset to present. */
+export function hasExperienceMedia(mediaPlan?: CaseStudyMediaPlan): boolean {
+  return Boolean(
+    mediaPlan &&
+      [mediaPlan.experience.primary, ...mediaPlan.experience.secondary].some(isApprovedAsset)
+  );
+}
+
+/** True when the gallery has at least one approved asset to present. */
+export function hasGalleryMedia(mediaPlan?: CaseStudyMediaPlan): boolean {
+  return Boolean(mediaPlan?.gallery.some(isApprovedAsset));
+}

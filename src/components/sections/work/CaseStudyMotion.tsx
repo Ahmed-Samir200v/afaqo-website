@@ -155,7 +155,7 @@ export function CaseStudySectionNav({ sections }: { sections: CaseStudyNavSectio
     <aside className={styles.sectionSidebarCol} aria-label="Case study sections">
       <nav className={styles.sectionNav} aria-label="Case study section navigation">
         <div className={styles.sectionNavInner}>
-          <div ref={navListRef} className={styles.sectionNavLinks} role="list">
+          <div ref={navListRef} className={styles.sectionNavLinks}>
             {sections.map((section, idx) => {
               const isActive = activeId === section.id;
               return (
@@ -165,7 +165,6 @@ export function CaseStudySectionNav({ sections }: { sections: CaseStudyNavSectio
                     linkRefs.current[section.id] = el;
                   }}
                   href={`#${section.id}`}
-                  role="listitem"
                   aria-current={isActive ? "location" : undefined}
                   className={`${styles.sectionNavLink} ${isActive ? styles.sectionNavLinkActive : ""}`}
                   onClick={() => setActiveId(section.id)}

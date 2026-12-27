@@ -28,7 +28,7 @@ The values below were verified in `src/app/globals.css` and `src/app/layout.tsx`
 - Body and UI type: Inter, weights 400-500
 - Arabic type: IBM Plex Sans Arabic, weights 400-600
 
-Fonts are loaded with `next/font/google` and exposed through CSS variables. Reuse those variables. Do not add a second font-loading system.
+Fonts are loaded with `next/font/local` and exposed through CSS variables. Reuse those variables. Do not add a second font-loading system.
 
 The global token layer also defines dark and light surfaces, text and border colors, fluid type sizes, page gutters, section spacing, radii, durations, easings, and content widths. Use those tokens before introducing local constants. Existing section-specific values and styling approaches may remain. Do not normalize or consolidate them merely because multiple approaches exist; consolidation requires explicit approval and demonstrated benefit.
 
@@ -51,4 +51,4 @@ Files under `public/brand/` and approved supplied project imagery are source ass
 - The implemented light brand surface is Soft Ivory `#F9F8F4`, with Supporting White `#FFFFFF` used where established.
 - The current hero uses `CREATIVE TECHNOLOGY / IMMERSIVE EXPERIENCES`; it does not present the exact phrase “Creative Technology Company.”
 - The exact core statement is not current page copy; its meaning is represented by the longer hero body.
-- The styling system is hybrid: Tailwind CSS v4 is loaded, while much of the site uses global CSS, CSS custom properties, inline styles, embedded media queries, and one CSS module. Do not assume utility classes are the sole styling convention.
+- The styling system is hybrid: the site uses global CSS, CSS custom properties, inline styles, embedded media queries and CSS modules.

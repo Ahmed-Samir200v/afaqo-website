@@ -1,28 +1,21 @@
 import type { Metadata } from "next";
 import ResponsiveImage from "@/components/ui/ResponsiveImage";
 import Link from "next/link";
+import { breadcrumbNode, pageMetadata, webPageNode } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import styles from "@/components/sections/industries/Industries.module.css";
 
-export const metadata: Metadata = {
-  title: "Industries We Serve | Industrial XR & Immersive Experiences | AFAQO",
-  description:
-    "See how AFAQO applies immersive technology and interactive 3D across industry, energy, education, culture, architecture and enterprise.",
-  alternates: { canonical: "/industries/" },
-  openGraph: {
-    title: "Industries We Serve | Industrial XR & Immersive Experiences | AFAQO",
-    description:
-      "See how AFAQO applies immersive technology and interactive 3D across industry, energy, education, culture, architecture and enterprise.",
-    url: "/industries/",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Industries We Serve | Industrial XR & Immersive Experiences | AFAQO",
-    description:
-      "See how AFAQO applies immersive technology and interactive 3D across industry, energy, education, culture, architecture and enterprise.",
-  },
-};
+const title = "Industries We Serve | Industrial XR & Immersive Experiences | AFAQO";
+const description =
+  "See how AFAQO applies immersive technology and interactive 3D across industry, energy, education, culture, architecture and enterprise.";
+
+export const metadata: Metadata = pageMetadata({
+  title,
+  description,
+  path: "/industries/",
+});
 
 const sectors = [
   {
@@ -186,6 +179,12 @@ export default function IndustriesPage() {
   return (
     <div className={styles.industriesPage}>
       {/* S00: Route Header (Unified Home Navigation) */}
+      <JsonLd
+        graph={[
+          webPageNode({ name: title, description, path: "/industries/" }),
+          breadcrumbNode([{ name: "Home", path: "/" }, { name: "Industries", path: "/industries/" }]),
+        ]}
+      />
       <Header />
 
       <main id="main-content" tabIndex={-1}>

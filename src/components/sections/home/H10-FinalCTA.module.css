@@ -165,7 +165,7 @@
 
 /* RIGHT: ROBOT AREA */
 
-.robotArea {
+.exhibitArea {
   position: relative;
   z-index: 2;
 
@@ -175,7 +175,7 @@
   padding: 18px 18px 18px 0;
 }
 
-.robotExhibit {
+.exhibit {
   position: relative;
 
   width: 100%;
@@ -201,83 +201,24 @@
     0 16px 45px rgba(5, 13, 36, 0.04);
 }
 
-.robotAmbient {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-
-  background: radial-gradient(
-    circle at 52% 45%,
-    rgba(0, 209, 255, 0.09),
-    rgba(8, 102, 255, 0.04) 34%,
-    transparent 70%
-  );
+.exhibitImage {
+  object-fit: cover;
+  object-position: 53% center;
 }
 
-.robotLabel {
+.exhibitLabel {
   position: absolute;
   z-index: 3;
   top: 24px;
   left: 26px;
 
-  color: var(--color-text-secondary-on-light, #4D5C78);
+  color: rgba(255, 255, 255, 0.86);
   font-family: var(--font-inter, Inter), sans-serif;
   font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.14em;
 
   pointer-events: none;
-}
-
-/* CRITICAL SPLINE CONTAINMENT */
-
-.robotViewport {
-  position: absolute;
-  inset: 0;
-
-  z-index: 1;
-
-  width: 100%;
-  height: 100%;
-
-  overflow: hidden;
-
-  border-radius: inherit;
-
-  contain: layout paint size;
-}
-
-.robotViewport > div,
-.robotViewport > div > div {
-  width: 100% !important;
-  height: 100% !important;
-
-  max-width: 100% !important;
-  max-height: 100% !important;
-
-  position: relative !important;
-  overflow: hidden !important;
-}
-
-.robotViewport canvas {
-  display: block !important;
-
-  width: 100% !important;
-  height: 100% !important;
-
-  max-width: 100% !important;
-  max-height: 100% !important;
-
-  position: relative !important;
-  inset: auto !important;
-  outline: none;
-}
-
-.spline {
-  width: 100% !important;
-  height: 100% !important;
-  display: block !important;
-  position: relative !important;
 }
 
 /* TABLET (768px – 1080px) */
@@ -296,7 +237,7 @@
     font-size: clamp(44px, 5vw, 62px);
   }
 
-  .robotExhibit {
+  .exhibit {
     min-height: 540px;
   }
 
@@ -349,20 +290,20 @@
     font-size: 11px;
   }
 
-  .robotArea {
+  .exhibitArea {
     order: 2;
     width: 100%;
     height: auto;
     padding: 12px;
   }
 
-  .robotExhibit {
+  .exhibit {
     height: 420px;
     min-height: 400px;
     border-radius: 18px;
   }
 
-  .robotLabel {
+  .exhibitLabel {
     top: 18px;
     left: 18px;
     font-size: 9px;

@@ -200,7 +200,8 @@
 .input:focus,
 .select:focus,
 .textarea:focus {
-  outline: none;
+  outline: 2px solid var(--electric-blue, #0866FF);
+  outline-offset: 1px;
   border-color: var(--electric-blue, #0866FF);
   background-color: #FFFFFF;
   box-shadow: 0 0 0 3px rgba(8, 102, 255, 0.15);
@@ -243,25 +244,6 @@
   transform: none;
 }
 
-.feedbackSuccess {
-  background-color: #ECFDF5;
-  border: 1px solid #10B981;
-  border-radius: 0.75rem;
-  padding: 1.5rem;
-  color: #065F46;
-  font-family: var(--font-inter, sans-serif);
-  font-size: 0.95rem;
-  line-height: 1.6;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.feedbackTitle {
-  font-weight: 700;
-  font-size: 1.05rem;
-}
-
 .privacyCopy {
   font-family: var(--font-inter, sans-serif);
   font-size: 0.8rem;
@@ -271,42 +253,41 @@
   text-align: center;
 }
 
-.statusNotice {
-  background-color: rgba(8, 102, 255, 0.05);
-  border: 1px solid rgba(8, 102, 255, 0.18);
-  border-radius: var(--radius-lg, 10px);
-  padding: 1.15rem 1.25rem;
-  margin-bottom: 0.25rem;
-}
-
-.statusNoticeHeader {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin-bottom: 0.35rem;
-}
-
-.statusNoticeDot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--color-brand-blue, #0866FF);
-  box-shadow: 0 0 0 3px rgba(8, 102, 255, 0.16);
-  display: inline-block;
-  flex-shrink: 0;
-}
-
-.statusNoticeTitle {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--color-brand-navy, #050D24);
-}
-
 .statusNoticeText {
   margin: 0;
   font-size: 0.84rem;
   color: var(--color-text-secondary-on-light, #4D5C78);
   line-height: 1.55;
+}
+
+.inlineLink {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--color-brand-blue, #0866FF);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.submitStatus {
+  font-family: var(--font-inter, sans-serif);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--color-brand-navy, #050D24);
+}
+
+.submitStatus:empty {
+  display: none;
+}
+
+.honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
 .fieldError {

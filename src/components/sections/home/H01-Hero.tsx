@@ -1,7 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import dynamic from "next/dynamic";
+import { useEffect, useRef } from "react";
 import ResponsiveImage from "@/components/ui/ResponsiveImage";
 import Link from "next/link";
 import gsap from "gsap";
@@ -9,11 +8,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { homeContent } from "@/content/global/home";
 import { useMotionPreference } from "@/lib/motion-preference";
 import { HeroPointerFX } from "./HeroPointerFX";
-
-const MoltenMetal = dynamic(() => import("@/components/ui/MoltenMetal"), {
-  ssr: false,
-  loading: () => null,
-});
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -29,36 +23,14 @@ export function H01Hero() {
   const contentWrapperRef = useRef<HTMLDivElement>(null);
   const bgScrollRef = useRef<HTMLDivElement>(null);
   const bgImageRef = useRef<HTMLImageElement>(null);
-  const moltenWrapperRef = useRef<HTMLDivElement>(null);
   const headline1LineRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const headline2LineRefs = useRef<(HTMLSpanElement | null)[]>([]);
   const bodyRef = useRef<HTMLParagraphElement>(null);
   const ctaRef = useRef<HTMLAnchorElement>(null);
   const metadataRef = useRef<HTMLDivElement>(null);
-  const [showDecorativeLayer, setShowDecorativeLayer] = useState(false);
 
   const { hero } = homeContent;
   const { shouldReduceMotion } = useMotionPreference();
-
-  useEffect(() => {
-    // The WebGL layer is decorative. Keep the cinematic treatment for large,
-    // fine-pointer screens and avoid a continuous GPU loop on mobile devices.
-    if (
-      shouldReduceMotion ||
-      !window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches
-    ) {
-      return;
-    }
-
-    const reveal = () => setShowDecorativeLayer(true);
-    const idleCallback = window.requestIdleCallback?.(reveal, { timeout: 1800 });
-    const timeout = idleCallback === undefined ? window.setTimeout(reveal, 900) : undefined;
-
-    return () => {
-      if (idleCallback !== undefined) window.cancelIdleCallback?.(idleCallback);
-      if (timeout !== undefined) window.clearTimeout(timeout);
-    };
-  }, [shouldReduceMotion]);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -73,7 +45,6 @@ export function H01Hero() {
         if (bodyRef.current) gsap.set(bodyRef.current, { opacity: 1, y: 0 });
         if (ctaRef.current) gsap.set(ctaRef.current, { opacity: 1, y: 0 });
         if (metadataRef.current) gsap.set(metadataRef.current, { opacity: 1, y: 0 });
-        if (moltenWrapperRef.current) gsap.set(moltenWrapperRef.current, { opacity: 0.18, scale: 1, y: 0 });
         return;
       }
 
@@ -94,8 +65,9 @@ export function H01Hero() {
       if (bgImageRef.current) {
         introTl.fromTo(
           bgImageRef.current,
-          { opacity: 0, scale: 1.045 },
-          { opacity: 1, scale: 1, duration: 1.4, ease: "power3.out" },
+          // Opacity stays at 1 so the largest element paints with the HTML, before scripts load.
+          { scale: 1.045 },
+          { scale: 1, duration: 1.4, ease: "power3.out" },
           0
         );
       }
@@ -176,15 +148,6 @@ export function H01Hero() {
           scrollTl.to(
             bgScrollRef.current,
             { scale: 1.04, y: -20, ease: "none" },
-            0
-          );
-        }
-
-        // Molten Metal depth response
-        if (moltenWrapperRef.current) {
-          scrollTl.to(
-            moltenWrapperRef.current,
-            { opacity: 0.12, y: -16, scale: 1.03, ease: "none" },
             0
           );
         }
@@ -310,14 +273,13 @@ export function H01Hero() {
       >
         <ResponsiveImage
           ref={bgImageRef}
-          src="/images/hero/afaqo-hero-desktop.jpg"
-          alt="AFAQO Cinematic Spatial Architecture"
+          src="/images/hero/afaqo-hero-industrial.jpg"
+          alt="An engineer at a control console viewing an industrial facility that turns into a digital 3D model"
           fill
           priority
           sizes="100vw"
           className="object-cover object-center"
           style={{
-            opacity: 0,
             filter: "brightness(0.98) contrast(1.05)",
           }}
         />
@@ -364,46 +326,6 @@ export function H01Hero() {
             "linear-gradient(180deg, rgba(5,13,36,0.48) 0%, transparent 20%)",
         }}
       />
-
-      {/* ====================================================================
-          Z2: REACT BITS MOLTEN METAL (Spatial Energy)
-          ==================================================================== */}
-      {showDecorativeLayer && (
-        <div
-          ref={moltenWrapperRef}
-          aria-hidden="true"
-          style={{
-          position: "absolute",
-          right: 0,
-          bottom: 0,
-          width: "clamp(380px, 62vw, 920px)",
-          height: "clamp(340px, 72vh, 800px)",
-          pointerEvents: "none",
-          zIndex: 2,
-          mixBlendMode: "screen",
-          opacity: 0.22,
-          maskImage:
-            "radial-gradient(ellipse at 70% 60%, black 24%, transparent 74%)",
-          WebkitMaskImage:
-            "radial-gradient(ellipse at 70% 60%, black 24%, transparent 74%)",
-        }}
-      >
-          <MoltenMetal
-            colors={["#0866FF", "#00D1FF"]}
-            coreColor="#FFFFFF"
-            backgroundColor="transparent"
-            opacity={1}
-            speed={0.24}
-            scale={3.5}
-            detail={3}
-            glow={1.5}
-            thickness={0.88}
-            swirl={0.8}
-            paused={shouldReduceMotion}
-            mouseInteraction={!shouldReduceMotion}
-          />
-        </div>
-      )}
 
       {/* ====================================================================
           Z3: CURSOR ENERGY HALO & MICRO SPARKS (HeroPointerFX)

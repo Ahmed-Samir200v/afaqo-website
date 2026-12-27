@@ -1,27 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { breadcrumbNode, pageMetadata, webPageNode } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import styles from "@/components/sections/technology/Technology.module.css";
 
-export const metadata: Metadata = {
-  title: "Technology & Real-Time Development | AFAQO",
-  description:
-    "How AFAQO approaches real-time engines, spatial computing, 3D asset pipelines and selective AI integration to build dependable interactive experiences.",
-  alternates: { canonical: "/technology-ai/" },
-  openGraph: {
-    title: "Technology & Real-Time Development | AFAQO",
-    description:
-      "How AFAQO approaches real-time engines, spatial computing, 3D asset pipelines and selective AI integration to build dependable interactive experiences.",
-    url: "/technology-ai/",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Technology & Real-Time Development | AFAQO",
-    description:
-      "How AFAQO approaches real-time engines, spatial computing, 3D asset pipelines and selective AI integration to build dependable interactive experiences.",
-  },
-};
+const title = "Technology & Real-Time Development | AFAQO";
+const description =
+  "How AFAQO approaches real-time engines, spatial computing, 3D asset pipelines and selective AI integration to build dependable interactive experiences.";
+
+export const metadata: Metadata = pageMetadata({
+  title,
+  description,
+  path: "/technology-ai/",
+});
 
 const architecturePillars = [
   {
@@ -152,6 +145,12 @@ export default function TechnologyAiPage() {
   return (
     <div className={styles.techPage}>
       {/* S00: Route Header (Unified Home Navigation) */}
+      <JsonLd
+        graph={[
+          webPageNode({ name: title, description, path: "/technology-ai/" }),
+          breadcrumbNode([{ name: "Home", path: "/" }, { name: "Technology & AI", path: "/technology-ai/" }]),
+        ]}
+      />
       <Header />
 
       <main id="main-content" tabIndex={-1}>

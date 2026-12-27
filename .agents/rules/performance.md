@@ -35,9 +35,9 @@ Protect Core Web Vitals: LCP, INP, and CLS. Treat mobile hardware and constraine
 
 - Scope and clean up all GSAP/ScrollTrigger work. Prefer transform and opacity.
 - Pause or reduce work offscreen, on hidden pages, with reduced motion, and on constrained/touch devices when appropriate.
-- Lazy-load Spline scenes and preserve fixed-size, visually compatible fallbacks. Do not make a remote 3D scene a prerequisite for primary content or navigation.
+- Do not add a remote 3D scene. The Spline integration was removed because its host could take the whole page down and its runtime was several megabytes. Any 3D embed needs an error boundary, a static fallback and approval.
 - Three.js is not part of the current AFAQO stack. It is an optional future technology requiring explicit justification and approval, including bundle-impact analysis and a fallback plan.
-- The current `MoltenMetal` effect is custom WebGL/canvas code. Preserve context cleanup, observer cleanup, DPR caps, resize discipline, and graceful failure.
+- There is no WebGL effect on the site. A new one needs a measured budget and approval.
 - Limit texture resolution, draw calls, shader complexity, DPR, and simultaneous animated canvases. Test thermal and battery behavior on mobile-class hardware.
 
 ## Layout and loading

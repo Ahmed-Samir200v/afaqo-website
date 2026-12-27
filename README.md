@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AFAQO Website
 
-## Getting Started
+Corporate website for [afaqo.tech](https://afaqo.tech). Next.js App Router, exported as static files and hosted on GitHub Pages.
 
-First, run the development server:
+## Develop
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. Before a pull request, run `npm run lint` and `npx tsc --noEmit`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Publish
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A push to `master` builds and publishes the site through `.github/workflows/deploy.yml`. There is no staging step.
 
-## Learn More
+## Where things are
 
-To learn more about Next.js, take a look at the following resources:
+| Path | Content |
+|---|---|
+| `src/content/` | Copy and project data |
+| `src/lib/seo.ts` | Page metadata, share images, structured data |
+| `public/images/` | Approved masters. Run `npm run optimize-images` after adding one |
+| `GEMINI.md`, `.agents/` | Working rules |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact form
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Without configuration the form opens the visitor's email app. To submit directly, set `NEXT_PUBLIC_CONTACT_ENDPOINT` at build time to an HTTPS address that accepts a JSON `POST`. The value is public, so never put a secret in it.

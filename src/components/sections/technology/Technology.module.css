@@ -84,7 +84,7 @@
   font-weight: 600;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--electric-blue, #0866FF);
+  color: var(--electric-cyan, #00D1FF);
   margin-bottom: 0.75rem;
   display: block;
 }
@@ -186,6 +186,11 @@
   margin: 0 auto;
 }
 
+/* Cyan is a dark-surface accent; on ivory it falls to 1.7:1. */
+.lightContainer .eyebrow {
+  color: var(--electric-blue, #0866FF);
+}
+
 .lightTitle {
   font-family: var(--font-manrope, sans-serif);
   font-size: clamp(2rem, 3.8vw, 2.85rem);
@@ -270,7 +275,7 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--electric-blue, #0866FF);
-  background: rgba(8, 102, 255, 0.08);
+  background: rgba(8, 102, 255, 0.04);
   padding: 0.35rem 0.75rem;
   border-radius: 9999px;
   margin-bottom: 1.25rem;
@@ -311,7 +316,7 @@
 }
 
 .specLabel {
-  color: #7A8194;
+  color: #56637C;
 }
 
 .specValue {

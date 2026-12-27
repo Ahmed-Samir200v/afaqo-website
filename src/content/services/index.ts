@@ -21,8 +21,8 @@ export const servicesContent = {
       description:
         "We design and develop VR, AR and mixed-reality experiences that help people interact with spaces, products and information in direct, purposeful ways.",
       tags: ["VR", "AR", "MR", "SPATIAL EXPERIENCES"],
-      image: "/images/hero/afaqo-hero-desktop.jpg",
-      href: "/services",
+      image: "/images/services/extended-reality.jpg",
+      href: "/services/extended-reality",
     },
     {
       number: "02",
@@ -31,7 +31,7 @@ export const servicesContent = {
         "We turn complex equipment, products, and operational environments into experiences users can navigate, inspect, and understand.",
       tags: ["EQUIPMENT EXPLORATION", "INTERACTIVE 3D", "TECHNICAL VISUALIZATION"],
       image: "/images/projects/taf35-robot/taf35-equipment-outdoor.webp",
-      href: "/services",
+      href: "/services/interactive-3d",
     },
     {
       number: "03",
@@ -40,7 +40,7 @@ export const servicesContent = {
         "We create detailed 3D representations of facilities and environments for visualization, orientation, and interactive exploration.",
       tags: ["FACILITY VISUALIZATION", "SPATIAL ORIENTATION", "DIGITAL REPLICAS"],
       image: "/images/projects/remal-park/remal-park.jpg",
-      href: "/services",
+      href: "/services/interactive-3d#digital-replicas",
     },
     {
       number: "04",
@@ -49,7 +49,7 @@ export const servicesContent = {
         "We build scenario-driven experiences that let teams learn about equipment, processes, and operational workflows in a digital setting.",
       tags: ["SIMULATION", "SCENARIO LEARNING", "IMMERSIVE TRAINING"],
       image: "/images/projects/industrial-training/oil and gas/industrial-training.png",
-      href: "/services",
+      href: "/services/simulation-immersive-training",
     },
   ] as ServiceItem[],
 };

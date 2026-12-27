@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import ResponsiveImage from "@/components/ui/ResponsiveImage";
 import Link from "next/link";
+import { breadcrumbNode, pageMetadata, socialImages, webPageNode } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { getAllCaseStudies } from "@/content/projects/case-studies";
@@ -31,24 +33,16 @@ import {
 } from "@/components/sections/services/ServiceIcons";
 import styles from "@/components/sections/services/Services.module.css";
 
-export const metadata: Metadata = {
-  title: "Immersive Technology Services | XR, 3D & Simulation | AFAQO",
-  description:
-    "Explore AFAQO's XR development, interactive 3D, digital environment visualization, real-time development and immersive training capabilities.",
-  alternates: { canonical: "/services/" },
-  openGraph: {
-    title: "Immersive Technology Services | XR, 3D & Simulation | AFAQO",
-    description:
-      "Explore AFAQO's XR development, interactive 3D, digital environment visualization, real-time development and immersive training capabilities.",
-    url: "/services/",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Immersive Technology Services | XR, 3D & Simulation | AFAQO",
-    description:
-      "Explore AFAQO's XR development, interactive 3D, digital environment visualization, real-time development and immersive training capabilities.",
-  },
-};
+const title = "Immersive Technology Services | XR, 3D & Simulation | AFAQO";
+const description =
+  "Explore AFAQO's XR development, interactive 3D, digital environment visualization, real-time development and immersive training capabilities.";
+
+export const metadata: Metadata = pageMetadata({
+  title,
+  description,
+  path: "/services/",
+  image: socialImages.services,
+});
 
 const servicesData: ServiceSectionProps[] = [
   {
@@ -59,8 +53,9 @@ const servicesData: ServiceSectionProps[] = [
     description:
       "We design VR, AR and mixed-reality experiences that help people interact with spaces, products and information in direct, purposeful ways. The experience starts with the user's task—not the headset.",
     tags: ["AR", "VR", "MR", "Spatial Experiences", "Interactive Physics"],
-    image: "/images/hero/afaqo-hero-desktop.jpg",
-    imageAlt: "Extended Reality (XR) immersive spatial computing - AFAQO",
+    image: "/images/services/extended-reality.jpg",
+    imageAlt: "A person in a mixed-reality headset reaching toward a building model that turns into a 3D wireframe",
+    imagePosition: "center 12%",
     badge: "Spatial / XR",
     cards: [
       {
@@ -245,6 +240,12 @@ export default function ServicesPage() {
   return (
     <div className={styles.servicesPage}>
       {/* S00: Route Header (Unified Home Navigation) */}
+      <JsonLd
+        graph={[
+          webPageNode({ type: "CollectionPage", name: title, description, path: "/services/" }),
+          breadcrumbNode([{ name: "Home", path: "/" }, { name: "Services", path: "/services/" }]),
+        ]}
+      />
       <Header />
 
       <main id="main-content" tabIndex={-1} className={styles.mainContent}>
@@ -305,6 +306,7 @@ export default function ServicesPage() {
               tags={service.tags}
               image={service.image}
               imageAlt={service.imageAlt}
+              imagePosition={service.imagePosition}
               badge={service.badge}
               cards={service.cards}
             />

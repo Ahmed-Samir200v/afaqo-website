@@ -1,28 +1,21 @@
 import type { Metadata } from "next";
 import ResponsiveImage from "@/components/ui/ResponsiveImage";
 import Link from "next/link";
+import { breadcrumbNode, pageMetadata, webPageNode } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import styles from "@/components/sections/about/About.module.css";
 
-export const metadata: Metadata = {
-  title: "About AFAQO | Creative Technology & Immersive Experiences",
-  description:
-    "AFAQO is a creative technology company based in Cairo, working globally. We turn complex ideas into immersive experiences across XR, interactive 3D and simulation.",
-  alternates: { canonical: "/about/" },
-  openGraph: {
-    title: "About AFAQO | Creative Technology & Immersive Experiences",
-    description:
-      "AFAQO is a creative technology company based in Cairo, working globally. We turn complex ideas into immersive experiences across XR, interactive 3D and simulation.",
-    url: "/about/",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "About AFAQO | Creative Technology & Immersive Experiences",
-    description:
-      "AFAQO is a creative technology company based in Cairo, working globally. We turn complex ideas into immersive experiences across XR, interactive 3D and simulation.",
-  },
-};
+const title = "About AFAQO | Creative Technology & Immersive Experiences";
+const description =
+  "AFAQO is a creative technology company based in Cairo, working globally. We turn complex ideas into immersive experiences across XR, interactive 3D and simulation.";
+
+export const metadata: Metadata = pageMetadata({
+  title,
+  description,
+  path: "/about/",
+});
 
 const collaborationPrinciples = [
   {
@@ -67,6 +60,12 @@ export default function AboutPage() {
   return (
     <div className={styles.aboutPage}>
       {/* S00: Route Header (Unified Home Navigation) */}
+      <JsonLd
+        graph={[
+          webPageNode({ type: "AboutPage", name: title, description, path: "/about/" }),
+          breadcrumbNode([{ name: "Home", path: "/" }, { name: "About", path: "/about/" }]),
+        ]}
+      />
       <Header />
 
       <main id="main-content" tabIndex={-1}>

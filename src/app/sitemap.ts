@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/seo";
 import { getAllCaseStudies } from "@/content/projects/case-studies";
 
 export const dynamic = "force-static";
 
+// `lastModified` is omitted on purpose: a build timestamp on every URL is inaccurate and teaches crawlers to ignore it.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://afaqo.tech").replace(/\/$/, "");
 
   const staticRoutes = [
     "",
@@ -22,16 +23,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const routes: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
-    url: route === "" ? `${siteUrl}/` : `${siteUrl}${route}/`,
-    lastModified: new Date(),
+    url: route === "" ? `${SITE_URL}/` : `${SITE_URL}${route}/`,
     changeFrequency: "monthly",
     priority: route === "" ? 1.0 : 0.8,
   }));
 
   const caseStudies = getAllCaseStudies();
   const caseStudyRoutes: MetadataRoute.Sitemap = caseStudies.map((cs) => ({
-    url: `${siteUrl}/work/${cs.slug}/`,
-    lastModified: new Date(),
+    url: `${SITE_URL}/work/${cs.slug}/`,
     changeFrequency: "monthly",
     priority: 0.7,
   }));

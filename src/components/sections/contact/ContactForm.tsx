@@ -13,6 +13,16 @@ interface FormData {
   timeline: string;
 }
 
+/**
+ * Optional HTTPS form endpoint (JSON POST), set at build time. The site is a static export, so there
+ * is no server of our own. Without it the form hands the brief to the visitor's email client.
+ */
+const CONTACT_ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT || "";
+const CONTACT_EMAIL = "info@afaqo.tech";
+const SUBMIT_TIMEOUT_MS = 15000;
+
+type SubmitStatus = "idle" | "sending" | "sent" | "failed" | "handed-off";
+
 interface FormErrors {
   name?: string;
   email?: string;
@@ -35,15 +45,16 @@ function getInitialFormData(searchParams: ReturnType<typeof useSearchParams>): F
   let matchedService = initialForm.serviceType;
   if (rawService) {
     const s = rawService.toLowerCase();
-    if (s.includes("extended reality") || s.includes("xr") || s.includes("vr") || s.includes("ar")) {
+    // Training is checked first: "simulxr" contains "xr".
+    if (/simul|training/.test(s)) {
+      matchedService = "SIMULXR Industrial Simulation & Training";
+    } else if (/\b(extended reality|xr|vr|ar|mr)\b/.test(s)) {
       matchedService = "Extended Reality (AR/VR/MR)";
     } else if (s.includes("interactive 3d") && !s.includes("replica")) {
       matchedService = "Interactive 3D Solutions";
-    } else if (s.includes("digital environment") || s.includes("replica")) {
+    } else if (/digital environment|replica/.test(s)) {
       matchedService = "Digital Environments & Replicas";
-    } else if (s.includes("simulation") || s.includes("simulxr") || s.includes("training")) {
-      matchedService = "SIMULXR Industrial Simulation & Training";
-    } else if (s.includes("production") || s.includes("optimization")) {
+    } else if (/production|optimization/.test(s)) {
       matchedService = "3D Content Production & Optimization";
     }
   }
@@ -78,6 +89,8 @@ function ContactFormInner() {
   const [formData, setFormData] = useState<FormData>(() => getInitialFormData(searchParams));
   const [errors, setErrors] = useState<FormErrors>({});
   const [copied, setCopied] = useState(false);
+  const [status, setStatus] = useState<SubmitStatus>("idle");
+  const [website, setWebsite] = useState("");
 
   const validate = (): boolean => {
     const nextErrors: FormErrors = {};
@@ -92,16 +105,54 @@ function ContactFormInner() {
       nextErrors.message = "Please provide a brief overview of your project objectives.";
     }
     setErrors(nextErrors);
+    const firstInvalid = (["name", "email", "message"] as const).find((field) => nextErrors[field]);
+    if (firstInvalid) document.getElementById(`contact-${firstInvalid}`)?.focus();
     return Object.keys(nextErrors).length === 0;
   };
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    if (!validate()) return;
-
+  const openEmailClient = () => {
     const subject = encodeURIComponent(`Project Inquiry: ${formData.serviceType} — ${formData.name.trim()}`);
     const body = encodeURIComponent(buildBriefText(formData));
-    window.location.href = `mailto:info@afaqo.tech?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+  };
+
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (status === "sending" || !validate()) return;
+
+    if (!CONTACT_ENDPOINT) {
+      openEmailClient();
+      setStatus("handed-off");
+      return;
+    }
+
+    // Honeypot: people never see this field. Drop the request without claiming it was sent.
+    if (website) return;
+
+    setStatus("sending");
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), SUBMIT_TIMEOUT_MS);
+    try {
+      const response = await fetch(CONTACT_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          company: formData.company.trim(),
+          serviceType: formData.serviceType,
+          timeline: formData.timeline,
+          message: formData.message.trim(),
+        }),
+        signal: controller.signal,
+      });
+      // Success is shown only when the endpoint confirms it.
+      setStatus(response.ok ? "sent" : "failed");
+    } catch {
+      setStatus("failed");
+    } finally {
+      clearTimeout(timeout);
+    }
   };
 
   const handleCopyBrief = async () => {
@@ -117,26 +168,12 @@ function ContactFormInner() {
 
   return (
     <form className={styles.inquiryForm} noValidate onSubmit={handleSubmit}>
-      {/* Honest Backend Integration Status Notice */}
-      <div
-        role="region"
-        aria-label="Submission Channel Status"
-        className={styles.statusNotice}
-      >
-        <div className={styles.statusNoticeHeader}>
-          <span className={styles.statusNoticeDot} aria-hidden="true" />
-          <strong className={styles.statusNoticeTitle}>
-            Direct Email Dispatch Active
-          </strong>
-        </div>
+      {!CONTACT_ENDPOINT && (
         <p className={styles.statusNoticeText}>
-          Automated server-side form submission is pending backend configuration. Complete your brief below to open a prefilled email to{" "}
-          <a href="mailto:info@afaqo.tech" className={styles.infoValueLink}>
-            info@afaqo.tech
-          </a>{" "}
-          or copy your formatted project brief directly.
+          Your brief opens as a ready-to-send email in your own email app. You can also write to{" "}
+          <a href={`mailto:${CONTACT_EMAIL}`} className={styles.inlineLink}>{CONTACT_EMAIL}</a>.
         </p>
-      </div>
+      )}
 
       <div className={styles.formRow}>
         <div className={styles.formGroup}>
@@ -279,13 +316,46 @@ function ContactFormInner() {
         )}
       </div>
 
+      {CONTACT_ENDPOINT && (
+        <div className={styles.honeypot} aria-hidden="true">
+          <label htmlFor="contact-website">Leave this field empty</label>
+          <input
+            id="contact-website"
+            name="website"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            value={website}
+            onChange={(e) => setWebsite(e.target.value)}
+          />
+        </div>
+      )}
+
       <div className={styles.actionRow}>
-        <button type="submit" className={styles.submitBtn}>
-          Open Brief in Email Client
+        <button type="submit" className={styles.submitBtn} disabled={status === "sending"}>
+          {!CONTACT_ENDPOINT
+            ? "Email Your Project Brief"
+            : status === "sending" ? "Sending…" : "Send Project Brief"}
         </button>
         <button type="button" onClick={handleCopyBrief} className={styles.secondaryBtn}>
-          {copied ? "Brief Copied to Clipboard" : "Copy Formatted Brief"}
+          {copied ? "Brief Copied" : "Copy Brief"}
         </button>
+      </div>
+
+      <div role="status" className={styles.submitStatus}>
+        {status === "sent" && <p>Your project brief was sent. Thank you.</p>}
+        {status === "failed" && (
+          <p>
+            Your brief could not be sent and nothing was submitted. Try again, or{" "}
+            <button type="button" onClick={openEmailClient} className={styles.inlineLink}>send it by email</button>.
+          </p>
+        )}
+        {status === "handed-off" && (
+          <p>
+            Your email app should now be open with the brief. Press send there to reach us. If nothing opened,
+            copy the brief and email it to {CONTACT_EMAIL}.
+          </p>
+        )}
       </div>
 
       <p className={styles.privacyCopy}>

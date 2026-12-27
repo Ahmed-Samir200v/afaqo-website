@@ -160,7 +160,7 @@ export function S05ReadinessSystems() {
             <article key={system.id} className={styles.mobileReadinessCard}>
               <div className={styles.mobileCardHeader}>
                 <span className={styles.mobileCardNum}>{system.number}</span>
-                <h4 className={styles.mobileCardTitle}>{system.title}</h4>
+                <h3 className={styles.mobileCardTitle}>{system.title}</h3>
               </div>
 
               <div className={styles.mobileCardImgWrapper}>

@@ -7,10 +7,26 @@ import { Footer } from "@/components/layout/Footer";
 import {
   getCaseStudy,
   getAllCaseStudySlugs,
+  type CaseStudy,
 } from "@/content/projects/case-studies";
 import styles from "@/components/sections/work/CaseStudy.module.css";
 import { SumedCaseStudy } from "@/components/sections/work/case-studies/sumed/SumedCaseStudy";
-import { collectApprovedProjectImages } from "@/lib/case-study-media";
+import {
+  collectApprovedProjectImages,
+  hasExperienceMedia,
+  hasGalleryMedia,
+} from "@/lib/case-study-media";
+import {
+  ORGANIZATION_ID,
+  SITE_URL,
+  WEBSITE_ID,
+  breadcrumbNode,
+  pageMetadata,
+  socialImages,
+  webPageNode,
+  type SocialImage,
+} from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import {
   CinematicCaseStudyMedia,
   ExperienceCaseStudyMedia,
@@ -32,6 +48,44 @@ import {
   resolveStepIcon,
   type CaseStudyIconKind,
 } from "@/components/sections/work/case-studies/CaseStudyIcons";
+
+const metadataBySlug: Record<string, { title: string; description: string }> = {
+  "nakhal-fort": {
+    title: "Nakhal Fort Virtual Tour | AFAQO",
+    description:
+    "Explore how AFAQO transformed Nakhal Fort in Oman into an immersive Meta Quest 3 virtual heritage experience for spatial exploration and historical discovery.",
+  },
+  "simulxr-owt": {
+    title: "Oily Water Treatment Industrial XR Training | AFAQO",
+    description:
+    "See how AFAQO and SIMULXR transformed engineering references for an Oily Water Treatment facility into an interactive VR training environment.",
+  },
+  "taf35-robot-simulation": {
+    title: "TAF35 Robot Training Simulation | AFAQO",
+    description:
+    "A confidential Saudi technical training project translating equipment documentation into immersive procedural training.",
+  },
+  "remal-park": {
+    title: "Remal Park VR & Architectural Visualization | AFAQO",
+    description:
+      "How architectural CAD for Remal Park in Saudi Arabia became a cinematic visualization package and an explorable real-time environment for VR and desktop.",
+  },
+};
+
+const socialImageBySlug: Record<string, SocialImage> = {
+  "simulxr-owt": socialImages.oilyWaterTreatment,
+  "taf35-robot-simulation": socialImages.taf35,
+  "remal-park": socialImages.remalPark,
+};
+
+function caseStudySeo(slug: string, project: CaseStudy) {
+  return (
+    metadataBySlug[slug] ?? {
+      title: `${project.title} — Case Study | AFAQO`,
+      description: project.summary,
+    }
+  );
+}
 
 interface PageProps {
   params: Promise<{
@@ -63,50 +117,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const metadataBySlug: Record<string, { title: string; description: string }> = {
-    "nakhal-fort": {
-      title: "Nakhal Fort Virtual Tour | AFAQO",
-      description:
-        "Explore how AFAQO transformed Nakhal Fort in Oman into an immersive Meta Quest 3 virtual heritage experience for spatial exploration and historical discovery.",
-    },
-    "simulxr-owt": {
-      title: "Oily Water Treatment Industrial XR Training | AFAQO",
-      description:
-        "See how AFAQO and SIMULXR transformed engineering references for an Oily Water Treatment facility into an interactive VR training environment.",
-    },
-    "taf35-robot-simulation": {
-      title: "TAF35 Robot Training Simulation | AFAQO",
-      description:
-        "A confidential Saudi technical training project translating equipment documentation into immersive procedural training.",
-    },
-  };
-
-  const resolved = metadataBySlug[slug] ?? {
-    title: `${project.title} — Case Study | AFAQO`,
-    description: project.summary,
-  };
-  const canonicalUrl = `/work/${slug}/`;
-  const ogImage =
-    project.image ||
-    (project.mediaPlan?.hero.status === "approved" ? project.mediaPlan.hero.src : undefined);
-
-  return {
-    title: resolved.title,
-    description: resolved.description,
-    alternates: { canonical: canonicalUrl },
-    openGraph: {
-      title: resolved.title,
-      description: resolved.description,
-      url: canonicalUrl,
-      ...(ogImage ? { images: [{ url: ogImage, alt: project.imageAlt || project.title }] } : {}),
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: resolved.title,
-      description: resolved.description,
-      ...(ogImage ? { images: [ogImage] } : {}),
-    },
-  };
+  return pageMetadata({
+    ...caseStudySeo(slug, project),
+    path: `/work/${slug}/`,
+    image: socialImageBySlug[slug],
+  });
 }
 
 export default async function CaseStudyPage({ params }: PageProps) {
@@ -165,6 +180,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
     { label: "Status", value: project.tech.status, icon: "verified", code: "SYS.04" },
   ];
 
+  const labels = project.sectionLabels ?? {};
   const navSections: CaseStudyNavSection[] = [];
   if (project.overview.length > 0) {
     navSections.push({ id: "overview", label: "Overview", icon: "overview" });
@@ -175,13 +191,13 @@ export default async function CaseStudyPage({ params }: PageProps) {
     navSections.push({ id: "production-journey", label: "Process", icon: "process" });
   }
   if (project.buildProcess && project.buildProcess.length > 0) {
-    navSections.push({ id: "behind-the-build", label: "Engineering Inputs", icon: "cad" });
+    navSections.push({ id: "behind-the-build", label: labels.buildNav ?? "Engineering Inputs", icon: "cad" });
   }
   if (project.mediaPlan?.scrollMedia) {
     navSections.push({ id: "device-motion", label: "Device Motion", icon: "route" });
   }
-  if (project.mediaPlan) {
-    navSections.push({ id: "experience-showcase", label: "VR & Scenarios", icon: "headset" });
+  if (hasExperienceMedia(project.mediaPlan)) {
+    navSections.push({ id: "experience-showcase", label: labels.experienceNav ?? "VR & Scenarios", icon: "headset" });
   }
   if (project.tech) {
     navSections.push({ id: "tech-delivery", label: "Technology", icon: "cpu" });
@@ -189,12 +205,36 @@ export default async function CaseStudyPage({ params }: PageProps) {
   if (project.outcomes) {
     navSections.push({ id: "outcomes", label: "Deliverables", icon: "verified" });
   }
-  if (project.mediaPlan && project.mediaPlan.gallery.length > 0) {
+  if (hasGalleryMedia(project.mediaPlan)) {
     navSections.push({ id: "project-gallery", label: "Gallery", icon: "gallery" });
   }
 
+  const path = `/work/${slug}/`;
+  const seo = caseStudySeo(slug, project);
+  const graph = [
+    webPageNode({ name: seo.title, description: seo.description, path }),
+    {
+      "@type": "CreativeWork",
+      "@id": `${SITE_URL}${path}#project`,
+      name: project.title,
+      description: project.summary,
+      url: `${SITE_URL}${path}`,
+      genre: project.theme,
+      keywords: project.tags.join(", "),
+      creator: { "@id": ORGANIZATION_ID },
+      isPartOf: { "@id": WEBSITE_ID },
+      ...(socialImageBySlug[slug] ? { image: `${SITE_URL}${socialImageBySlug[slug].url}` } : {}),
+    },
+    breadcrumbNode([
+      { name: "Home", path: "/" },
+      { name: "Work", path: "/work/" },
+      { name: project.title, path },
+    ]),
+  ];
+
   return (
     <div className={styles.pageContainer}>
+      <JsonLd graph={graph} />
       {/* Unified Global Floating Glass Header */}
       <Header />
 
@@ -310,7 +350,8 @@ export default async function CaseStudyPage({ params }: PageProps) {
                         </h2>
                       </div>
                       <p className={styles.sectionSubtitle}>
-                        Scope, engineering foundation, and spatial context of the delivered environment.
+                        {labels.overviewSubtitle ??
+                          "Scope, engineering foundation, and spatial context of the delivered environment."}
                       </p>
                     </div>
 
@@ -319,7 +360,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
                         <span className={styles.cardIconBadge}>
                           <CaseStudyIcon kind="facility" size={18} />
                         </span>
-                        <span className={styles.challengeBoxTag}>FACILITY &amp; SYSTEM CONTEXT</span>
+                        <span className={styles.challengeBoxTag}>{labels.overviewTag ?? "FACILITY & SYSTEM CONTEXT"}</span>
                       </div>
                       <div className={styles.overviewParagraphs}>
                         {project.overview.map((paragraph) => (
@@ -405,7 +446,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
                       <span className={styles.cardIconBadge}>
                         <CaseStudyIcon kind="inspect" size={18} />
                       </span>
-                      <span className={styles.challengeBoxTag}>OPERATIONAL PROBLEM STATEMENT</span>
+                      <span className={styles.challengeBoxTag}>{labels.challengeTag ?? "OPERATIONAL PROBLEM STATEMENT"}</span>
                     </div>
                     <p className={styles.challengeText}>{project.challenge}</p>
                   </div>
@@ -454,7 +495,10 @@ export default async function CaseStudyPage({ params }: PageProps) {
               </section>
 
               {project.mediaPlan && (
-                <ProcessCaseStudyMedia media={project.mediaPlan.process} />
+                <ProcessCaseStudyMedia
+                  media={project.mediaPlan.process}
+                  subtitle={labels.processSubtitle}
+                />
               )}
 
               {/* P06 — Behind the Build (Production Process / Engineering Inputs) */}
@@ -470,7 +514,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
                       <div>
                         <div className={styles.sectionEyebrow}>
                           <CaseStudyIcon kind="cad" size={14} />
-                          <span>06 / ENGINEERING INPUTS &amp; PIPELINE</span>
+                          <span>06 / {labels.buildEyebrow ?? "ENGINEERING INPUTS & PIPELINE"}</span>
                           <span className={styles.eyebrowLine} aria-hidden="true" />
                         </div>
                         <h2 id="build-heading" className={styles.sectionHeading}>
@@ -518,7 +562,10 @@ export default async function CaseStudyPage({ params }: PageProps) {
               )}
 
               {project.mediaPlan && (
-                <ExperienceCaseStudyMedia media={project.mediaPlan.experience} />
+                <ExperienceCaseStudyMedia
+                  media={project.mediaPlan.experience}
+                  eyebrow={labels.experienceEyebrow}
+                />
               )}
 
               {/* P07 — Technology & Delivery */}
@@ -630,6 +677,8 @@ export default async function CaseStudyPage({ params }: PageProps) {
                   media={project.mediaPlan.gallery}
                   projectImages={approvedProjectImages}
                   projectTitle={project.title}
+                  eyebrow={labels.galleryEyebrow}
+                  subtitle={labels.gallerySubtitle}
                 />
               )}
 

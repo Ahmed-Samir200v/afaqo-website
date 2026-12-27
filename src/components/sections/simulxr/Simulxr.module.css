@@ -533,7 +533,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #6B7C99;
+  color: #56637C;
   background-color: #F0F4FC;
   padding: 0.25rem 0.65rem;
   border-radius: 4px;
@@ -659,7 +659,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #6B7C99;
+  color: #56637C;
 }
 
 .stageVisualThumb {
@@ -862,7 +862,7 @@
   font-family: var(--font-inter, sans-serif);
   font-size: 0.72rem;
   font-weight: 700;
-  color: #6B7C99;
+  color: #56637C;
 }
 
 .timelineStepName {
@@ -966,7 +966,7 @@
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: #6B7C99;
+  color: #56637C;
   text-transform: uppercase;
   margin-bottom: 0.75rem;
 }
@@ -2016,7 +2016,7 @@
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: #6B7C99;
+  color: #56637C;
   text-transform: uppercase;
 }
 
@@ -2189,7 +2189,7 @@
   font-family: var(--font-inter, sans-serif);
   font-size: 0.75rem;
   font-weight: 700;
-  color: #6B7C99;
+  color: #56637C;
   display: block;
   margin-bottom: 0.4rem;
 }
@@ -2330,7 +2330,7 @@
 .tierStepSub {
   font-family: var(--font-inter, sans-serif);
   font-size: 0.78rem;
-  color: #6B7C99;
+  color: #56637C;
 }
 
 .tierFlowConnector {
@@ -2449,7 +2449,7 @@
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  color: #6B7C99;
+  color: #56637C;
   text-transform: uppercase;
   margin-bottom: 0.65rem;
 }
@@ -2649,7 +2649,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #6B7C99;
+  color: #56637C;
 }
 
 .phaseCardTitle {

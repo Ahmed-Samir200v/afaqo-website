@@ -188,7 +188,7 @@ export function S06InAction() {
             {simulxrInActionData.layers.map((layer, index) => {
               const isSelected = activeLayerIndex === index;
               return (
-                <article
+                <div
                   key={layer.title}
                   tabIndex={0}
                   role="tab"
@@ -208,7 +208,7 @@ export function S06InAction() {
                   </div>
                   <h4 className={styles.layerHeadline}>{layer.description}</h4>
                   <p className={styles.layerDetail}>{layer.detail}</p>
-                </article>
+                </div>
               );
             })}
           </div>

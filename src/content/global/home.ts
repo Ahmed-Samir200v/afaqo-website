@@ -18,24 +18,6 @@ export interface HeroContent {
   };
 }
 
-export interface WhatWeDoStage {
-  number: string;
-  shortLabel: string;
-  title: string;
-  description: string;
-}
-
-export interface WhatWeDoContent {
-  eyebrow: string;
-  headline: string;
-  body: string;
-  stages: WhatWeDoStage[];
-  bottomSignature: {
-    line1: string;
-    line2: string;
-  };
-}
-
 export interface DeliveryStage {
   number: string;
   title: string;
@@ -114,53 +96,6 @@ export const homeContent = {
       scrollHint: "SCROLL TO EXPLORE",
     },
   } as HeroContent,
-
-  whatWeDo: {
-    eyebrow: "02 / WHAT WE DO",
-    headline: "Different capabilities.\nOne connected experience.",
-    body: "From understanding a challenge to designing, producing and implementing an interactive experience, we connect creative thinking with technical delivery.",
-    stages: [
-      {
-        number: "01",
-        shortLabel: "DISCOVER",
-        title: "Strategy & Discovery",
-        description:
-          "We begin by understanding the idea, challenge, users, objectives, and opportunities.",
-      },
-      {
-        number: "02",
-        shortLabel: "DESIGN",
-        title: "Creative & Experience Design",
-        description:
-          "We define the creative direction, user journey, interactions, and visual experience.",
-      },
-      {
-        number: "03",
-        shortLabel: "CREATE",
-        title: "3D & Digital Content Production",
-        description:
-          "We produce optimized 3D environments, digital assets, and visual content for immersive and interactive experiences.",
-      },
-      {
-        number: "04",
-        shortLabel: "DEVELOP",
-        title: "Interactive Development",
-        description:
-          "We develop and integrate interactive experiences for their intended platforms and use cases.",
-      },
-      {
-        number: "05",
-        shortLabel: "DELIVER",
-        title: "Integration & Delivery",
-        description:
-          "We test, optimize, deploy, and hand over the solution, with ongoing support where agreed.",
-      },
-    ],
-    bottomSignature: {
-      line1: "FROM A SINGLE POINT",
-      line2: "TO INFINITE HORIZONS ↗",
-    },
-  } as WhatWeDoContent,
 
   delivery: {
     eyebrow: "04 / HOW WE WORK",

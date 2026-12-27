@@ -357,6 +357,9 @@ export function HeroCaseStudyMedia({
     };
   }, [media, fallbackImage, fallbackAlt]);
 
+  // Unapproved slots are omitted instead of rendering an empty frame.
+  if (!isApprovedAsset(resolvedMedia)) return null;
+
   return (
     <div data-cs-hero-media>
       <CaseStudyMediaFrame
@@ -368,7 +371,8 @@ export function HeroCaseStudyMedia({
   );
 }
 
-export function OverviewCaseStudyMedia({ media }: { media: CaseStudyMediaAsset[] }) {
+export function OverviewCaseStudyMedia({ media: slots }: { media: CaseStudyMediaAsset[] }) {
+  const media = slots.filter(isApprovedAsset);
   if (media.length === 0) return null;
   return (
     <div
@@ -406,8 +410,10 @@ export function OverviewCaseStudyMedia({ media }: { media: CaseStudyMediaAsset[]
 
 export function ProcessCaseStudyMedia({
   media,
+  subtitle,
 }: {
   media: CaseStudyMediaPlan["process"];
+  subtitle?: string;
 }) {
   if (media.length === 0) return null;
   const isTaf35 = media.some((chapter) => chapter.id.toLowerCase().startsWith("taf35-"));
@@ -429,29 +435,34 @@ export function ProcessCaseStudyMedia({
             From source to <em>experience.</em>
           </h2>
           <p className={styles.mediaSectionSubtitle}>
-            {isTaf35
+            {subtitle ?? (isTaf35
               ? "Equipment references, component structures, assembly sequences, and maintenance workflows translated into an interactive training simulation."
-              : "Engineering references, spatial layouts, treatment assemblies, and process systems translated into an interactive real-time facility."}
+              : "Engineering references, spatial layouts, treatment assemblies, and process systems translated into an interactive real-time facility.")}
           </p>
         </div>
         <div className={styles.mediaProcessList}>
           {media.map((chapter, index) => {
             const chapterIcon = resolveMediaIcon(chapter.id, chapter.title);
+            const hasMedia = isApprovedAsset(chapter.media);
             return (
               <article
                 key={chapter.id}
                 className={`${styles.mediaProcessRow} ${
-                  chapter.align === "media-right" ? styles.mediaRight : ""
+                  hasMedia
+                    ? chapter.align === "media-right" ? styles.mediaRight : ""
+                    : styles.mediaProcessRowTextOnly
                 }`}
                 data-cs-process-row
               >
-                <div className={styles.mediaProcessFrameWrap} data-cs-process-media>
-                  <CaseStudyMediaFrame
-                    asset={chapter.media}
-                    sizes="(max-width: 899px) 100vw, 54vw"
-                    darkCaption
-                  />
-                </div>
+                {hasMedia && (
+                  <div className={styles.mediaProcessFrameWrap} data-cs-process-media>
+                    <CaseStudyMediaFrame
+                      asset={chapter.media}
+                      sizes="(max-width: 899px) 100vw, 54vw"
+                      darkCaption
+                    />
+                  </div>
+                )}
                 <div className={styles.mediaProcessCopy} data-cs-process-copy>
                   <div className={styles.mediaProcessStepHeader}>
                     <span className={styles.mediaProcessIconBadge}>
@@ -477,6 +488,7 @@ export function ProcessCaseStudyMedia({
 }
 
 export function CinematicCaseStudyMedia({ media }: { media: CaseStudyMediaAsset }) {
+  if (!isApprovedAsset(media)) return null;
   const isVideo = media.type === "video" || media.type === "youtube";
   const badgeIcon = isVideo
     ? "play"
@@ -527,15 +539,21 @@ function resolveInteractionTagLabel(item: CaseStudyMediaAsset): string {
 
 export function ExperienceCaseStudyMedia({
   media,
+  eyebrow = "IMMERSIVE TRAINING & SCENARIOS",
 }: {
   media: CaseStudyMediaPlan["experience"];
+  eyebrow?: string;
 }) {
-  const interactionItems = media.secondary.filter(
+  const secondary = media.secondary.filter(isApprovedAsset);
+  const hasPrimary = isApprovedAsset(media.primary);
+  const interactionItems = secondary.filter(
     (item) => !isScenarioAsset(item.id, item.caption)
   );
-  const scenarioItems = media.secondary.filter((item) =>
+  const scenarioItems = secondary.filter((item) =>
     isScenarioAsset(item.id, item.caption)
   );
+
+  if (!hasPrimary && secondary.length === 0) return null;
 
   return (
     <section
@@ -549,7 +567,7 @@ export function ExperienceCaseStudyMedia({
           <div>
             <div className={styles.sectionEyebrow}>
               <CaseStudyIcon kind="headset" size={14} />
-              <span>07 / IMMERSIVE TRAINING &amp; SCENARIOS</span>
+              <span>07 / {eyebrow}</span>
               <span className={styles.eyebrowLine} aria-hidden="true" />
             </div>
             <h2 id="experience-showcase-heading" className={styles.sectionHeading}>
@@ -559,7 +577,7 @@ export function ExperienceCaseStudyMedia({
           <p className={styles.sectionSubtitle}>{media.copy}</p>
         </div>
 
-        <div className={styles.experiencePrimaryBlock} data-cs-media>
+        {hasPrimary && <div className={styles.experiencePrimaryBlock} data-cs-media>
           <div className={styles.experiencePrimaryHeader}>
             <span className={styles.experiencePrimaryIcon}>
               <CaseStudyIcon kind="headset" size={18} />
@@ -570,7 +588,7 @@ export function ExperienceCaseStudyMedia({
             asset={media.primary}
             className={styles.experiencePrimary}
           />
-        </div>
+        </div>}
 
         {interactionItems.length > 0 && (
           <div className={styles.experienceSecondaryGrid}>
@@ -947,14 +965,19 @@ function CaseStudyGalleryLightbox({
 }
 
 export function FinalCaseStudyGallery({
-  media,
+  media: slots,
   projectImages,
   projectTitle,
+  eyebrow = "EQUIPMENT & COMPONENT GALLERY",
+  subtitle = "Selected views of reconstructed equipment, assemblies, and spatial environments.",
 }: {
+  eyebrow?: string;
+  subtitle?: string;
   media: CaseStudyMediaAsset[];
   projectImages?: CaseStudyMediaAsset[];
   projectTitle?: string;
 }) {
+  const media = useMemo(() => slots.filter(isApprovedAsset), [slots]);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const originButtonRef = useRef<HTMLButtonElement | null>(null);
 
@@ -1013,7 +1036,7 @@ export function FinalCaseStudyGallery({
           <div>
             <div className={styles.sectionEyebrow}>
               <CaseStudyIcon kind="gallery" size={14} />
-              <span>10 / EQUIPMENT &amp; COMPONENT GALLERY</span>
+              <span>10 / {eyebrow}</span>
               <span className={styles.eyebrowLine} aria-hidden="true" />
             </div>
             <h2 id="final-gallery-heading" className={styles.sectionHeading}>
@@ -1021,7 +1044,7 @@ export function FinalCaseStudyGallery({
             </h2>
           </div>
           <p className={styles.sectionSubtitle}>
-            Selected views of reconstructed equipment, assemblies, and spatial environments.
+            {subtitle}
             {lightboxItems.length > 0 && " Select any image to inspect the full project gallery."}
           </p>
         </div>

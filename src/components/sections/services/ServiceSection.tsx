@@ -16,6 +16,8 @@ export interface ServiceSectionProps {
   tags: string[];
   image: string;
   imageAlt?: string;
+  /** CSS object-position for artwork that is not 16:9. */
+  imagePosition?: string;
   badge: string;
   cards: Omit<CapabilityCardData, "serviceTitle">[];
   isFirst?: boolean;
@@ -31,6 +33,7 @@ export function ServiceSection({
   tags,
   image,
   imageAlt,
+  imagePosition,
   badge,
   cards,
   isFirst = false,
@@ -112,6 +115,7 @@ export function ServiceSection({
                 priority={number === "01"}
                 sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1199px) min(720px, calc(100vw - 80px)), 680px"
                 className={styles.serviceMediaImage}
+                style={imagePosition ? { objectPosition: imagePosition } : undefined}
               />
             </div>
           </div>

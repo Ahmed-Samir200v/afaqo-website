@@ -1,32 +1,31 @@
 import type { Metadata } from "next";
+import { breadcrumbNode, pageMetadata, webPageNode } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ContactForm } from "@/components/sections/contact/ContactForm";
 import styles from "@/components/sections/contact/Contact.module.css";
 
-export const metadata: Metadata = {
-  title: "Start a Project | Contact AFAQO",
-  description:
-    "Discuss an XR, interactive 3D, simulation or digital environment project with AFAQO. Based in Cairo, working globally.",
-  alternates: { canonical: "/contact/" },
-  openGraph: {
-    title: "Start a Project | Contact AFAQO",
-    description:
-      "Discuss an XR, interactive 3D, simulation or digital environment project with AFAQO. Based in Cairo, working globally.",
-    url: "/contact/",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Start a Project | Contact AFAQO",
-    description:
-      "Discuss an XR, interactive 3D, simulation or digital environment project with AFAQO. Based in Cairo, working globally.",
-  },
-};
+const title = "Start a Project | Contact AFAQO";
+const description =
+  "Discuss an XR, interactive 3D, simulation or digital environment project with AFAQO. Based in Cairo, working globally.";
+
+export const metadata: Metadata = pageMetadata({
+  title,
+  description,
+  path: "/contact/",
+});
 
 export default function ContactPage() {
   return (
     <div className={styles.contactPage}>
       {/* S00: Route Header (Unified Home Navigation) */}
+      <JsonLd
+        graph={[
+          webPageNode({ type: "ContactPage", name: title, description, path: "/contact/" }),
+          breadcrumbNode([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact/" }]),
+        ]}
+      />
       <Header />
 
       {/* Main Split Grid */}

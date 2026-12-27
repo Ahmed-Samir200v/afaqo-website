@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { SITE_URL, siteGraph, socialImages } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import "./globals.css";
 
 const manrope = localFont({
-  src: "./fonts/Manrope.ttf",
+  src: "./fonts/Manrope.woff2",
   variable: "--font-manrope",
   weight: "300 600",
   display: "swap",
 });
 
 const inter = localFont({
-  src: "./fonts/Inter.ttf",
+  src: "./fonts/Inter.woff2",
   variable: "--font-inter",
   weight: "400 500",
   display: "swap",
@@ -18,18 +20,18 @@ const inter = localFont({
 
 const ibmPlexArabic = localFont({
   src: [
-    { path: "./fonts/IBMPlexSansArabic-Regular.ttf", weight: "400" },
-    { path: "./fonts/IBMPlexSansArabic-Medium.ttf", weight: "500" },
-    { path: "./fonts/IBMPlexSansArabic-SemiBold.ttf", weight: "600" },
+    { path: "./fonts/IBMPlexSansArabic-Regular.woff2", weight: "400" },
+    { path: "./fonts/IBMPlexSansArabic-Medium.woff2", weight: "500" },
+    { path: "./fonts/IBMPlexSansArabic-SemiBold.woff2", weight: "600" },
   ],
   variable: "--font-ibm-plex-arabic",
   display: "swap",
+  // Arabic text appears on few routes; the browser fetches it on demand.
+  preload: false,
 });
 
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://afaqo.tech").replace(/\/$/, "");
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
   title: "AFAQO — Immersive Digital Transformation",
   description: "Next-generation digital transformation and immersive solutions.",
   openGraph: {
@@ -38,21 +40,14 @@ export const metadata: Metadata = {
     siteName: "AFAQO",
     locale: "en_US",
     type: "website",
-    url: siteUrl,
-    images: [
-      {
-        url: "/images/hero/afaqo-hero-desktop.jpg",
-        width: 1920,
-        height: 1080,
-        alt: "AFAQO immersive digital experience",
-      },
-    ],
+    url: SITE_URL,
+    images: [socialImages.afaqo],
   },
   twitter: {
     card: "summary_large_image",
     title: "AFAQO — Immersive Digital Transformation",
     description: "Next-generation digital transformation and immersive solutions.",
-    images: ["/images/hero/afaqo-hero-desktop.jpg"],
+    images: [socialImages.afaqo.url],
   },
 };
 
@@ -69,7 +64,10 @@ export default function RootLayout({
       data-force-motion="true"
       className={`${manrope.variable} ${inter.variable} ${ibmPlexArabic.variable}`}
     >
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        <JsonLd graph={siteGraph} />
+        {children}
+      </body>
     </html>
   );
 }

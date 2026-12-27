@@ -139,6 +139,7 @@ export function Header({
   const [openMegaMenu, setOpenMegaMenu] = useState<string | null>(null);
   const openTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const openAtPressRef = useRef(false);
   const disclosureRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
   const clearMenuTimers = useCallback(() => {
@@ -328,7 +329,17 @@ export function Header({
                     aria-label={`${isOpen ? "Close" : "Open"} ${item.label} navigation`}
                     aria-expanded={isOpen}
                     aria-controls={`mega-menu-${item.href.slice(1)}`}
-                    onClick={() => isOpen ? closeMenu(true) : openMenu(item.label, true)}
+                    onPointerDown={() => { openAtPressRef.current = isOpen; }}
+                    onClick={(event) => {
+                      // Focus and hover already open the menu before `click` fires, so a plain toggle
+                      // would close it again. Judge touch by the state at press; keep it open for mouse.
+                      const { pointerType } = event.nativeEvent as PointerEvent;
+                      const shouldClose = pointerType === "mouse"
+                        ? false
+                        : pointerType ? openAtPressRef.current : isOpen;
+                      if (shouldClose) closeMenu(true);
+                      else openMenu(item.label, true);
+                    }}
                   >
                     <span aria-hidden="true" className={`${megaStyles.chevron} ${isOpen ? megaStyles.chevronOpen : ""}`}>⌄</span>
                   </button>

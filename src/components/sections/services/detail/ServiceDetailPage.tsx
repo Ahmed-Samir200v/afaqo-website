@@ -4,6 +4,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { ORGANIZATION_ID, SITE_URL, breadcrumbNode, pageMetadata, socialImages, webPageNode, type SocialImage } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { getCaseStudy } from "@/content/projects/case-studies";
 import { serviceDetails, serviceDetailProcess, type ServiceDetail, type CapabilityIcon } from "@/content/services/details";
 import {
@@ -23,21 +25,20 @@ const icons = {
   walkthrough: IconWalkthroughs, learning: IconGuidedLearning,
 } satisfies Record<CapabilityIcon, typeof IconVRHeadset>;
 
-const origin = (process.env.NEXT_PUBLIC_SITE_URL || "https://afaqo.tech").replace(/\/$/, "");
+const serviceSocialImages: Record<ServiceDetail["slug"], SocialImage> = {
+  "extended-reality": socialImages.services,
+  "interactive-3d": socialImages.taf35,
+  "real-time-3d-production": socialImages.remalPark,
+  "simulation-immersive-training": socialImages.simulationTraining,
+};
 
 export function serviceDetailMetadata(service: ServiceDetail): Metadata {
-  const url = `${origin}/services/${service.slug}/`;
-  return {
+  return pageMetadata({
     title: service.seoTitle,
     description: service.seoDescription,
-    alternates: { canonical: url },
-    openGraph: {
-      type: "website", siteName: "AFAQO", locale: "en_US", url,
-      title: service.seoTitle, description: service.seoDescription,
-      images: [{ url: `${origin}${service.image}`, alt: service.imageAlt }],
-    },
-    twitter: { card: "summary_large_image", title: service.seoTitle, description: service.seoDescription, images: [`${origin}${service.image}`] },
-  };
+    path: `/services/${service.slug}/`,
+    image: serviceSocialImages[service.slug],
+  });
 }
 
 function Arrow() { return <span aria-hidden="true">↗</span>; }
@@ -149,22 +150,29 @@ function ServiceFAQ({ service }: { service: ServiceDetail }) {
 }
 
 export function ServiceDetailPage({ service }: { service: ServiceDetail }) {
-  const url = `${origin}/services/${service.slug}/`;
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "Service", "@id": `${url}#service`, name: service.title, description: service.seoDescription, url, provider: { "@type": "Organization", name: "AFAQO", url: origin } },
-      { "@type": "BreadcrumbList", itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Services", item: `${origin}/services/` },
-        { "@type": "ListItem", position: 2, name: service.title, item: url },
-      ] },
-    ],
-  };
+  const path = `/services/${service.slug}/`;
+  const graph = [
+    {
+      "@type": "Service",
+      "@id": `${SITE_URL}${path}#service`,
+      name: service.title,
+      serviceType: service.shortTitle,
+      description: service.seoDescription,
+      url: `${SITE_URL}${path}`,
+      provider: { "@id": ORGANIZATION_ID },
+    },
+    webPageNode({ name: service.seoTitle, description: service.seoDescription, path }),
+    breadcrumbNode([
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/services/" },
+      { name: service.title, path },
+    ]),
+  ];
   return (
     <div className={styles.page}>
       <Header />
       <main id="main-content" tabIndex={-1} className={styles.main}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+        <JsonLd graph={graph} />
         <ServiceDetailReveal>
           <ServiceDetailHero service={service} />
           <nav className={styles.contents} aria-label="On this page"><div className={`page-container ${styles.contentsLinks}`}>
@@ -192,7 +200,7 @@ export function ServiceDetailPage({ service }: { service: ServiceDetail }) {
           </div></section>
 
           <Section id="industries" eyebrow="05 / Industries & disciplines" title="Built around the context of use.">
-            <div className={styles.industries}>{service.industries.map((item) => <article key={item.title} data-detail-reveal><h3>{item.title}</h3><p>{item.text}</p><Link className={styles.textLink} href={`/industries#${item.anchor}`} aria-label={`Explore ${item.title} applications`}>Explore industry <Arrow /></Link></article>)}</div>
+            <div className={styles.industries}>{service.industries.map((item) => <article key={item.title} data-detail-reveal><h3>{item.title}</h3><p>{item.text}</p><Link className={styles.textLink} href={`/industries#${item.anchor}`} aria-label={`Explore industry: ${item.title}`}>Explore industry <Arrow /></Link></article>)}</div>
           </Section>
 
           <Section id="technology" eyebrow="06 / Tools & technology" title="The stack follows the experience." dark>
