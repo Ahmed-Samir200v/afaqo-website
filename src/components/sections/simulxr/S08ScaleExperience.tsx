@@ -183,7 +183,7 @@ export function S08ScaleExperience() {
             <article key={tier.id} className={styles.mobileScaleCard}>
               <div className={styles.mobileTierHeader}>
                 <span className={styles.mobileTierBadge}>TIER {tier.level}</span>
-                <h4 className={styles.mobileTierTitle}>{tier.title} ({tier.subtitle})</h4>
+                <h3 className={styles.mobileTierTitle}>{tier.title} ({tier.subtitle})</h3>
               </div>
               <p className={styles.mobileTierDesc}>{tier.description}</p>
               <div className={styles.mobileExamplesRow}>

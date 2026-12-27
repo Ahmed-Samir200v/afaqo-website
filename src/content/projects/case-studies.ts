@@ -38,6 +38,20 @@ export interface CaseStudyMediaPlan {
   gallery: CaseStudyMediaAsset[];
 }
 
+/** Overrides for shared template labels whose defaults describe industrial facilities. */
+export interface CaseStudySectionLabels {
+  overviewSubtitle: string;
+  overviewTag: string;
+  challengeTag: string;
+  processSubtitle: string;
+  buildEyebrow: string;
+  buildNav: string;
+  experienceEyebrow: string;
+  experienceNav: string;
+  galleryEyebrow: string;
+  gallerySubtitle: string;
+}
+
 export interface CaseStudy {
   slug: string;
   title: string;
@@ -64,6 +78,7 @@ export interface CaseStudy {
   nextSlug: string;
   public?: boolean;
   mediaPlan?: CaseStudyMediaPlan;
+  sectionLabels?: Partial<CaseStudySectionLabels>;
 }
 
 const awaitingImage = (id: string, aspectRatio: CaseStudyMediaAsset["aspectRatio"] = "16/9"): CaseStudyMediaAsset => ({
@@ -102,7 +117,8 @@ export const caseStudies: Record<string, CaseStudy> = {
     summary: "Transforming engineering documentation for an Oily Water Treatment facility into an interactive digital environment for immersive facility familiarization and scenario-based workforce training.",
     overview: [
       "The project involved creating a digital VR training environment for a complete Oily Water Treatment facility in Egypt.",
-      "CAD files, Navisworks models, P&ID documentation, and engineering references formed the foundation for an engineering-reference-based interactive digital facility developed under the SIMULXR industrial training solution."
+      "CAD files, Navisworks models, P&ID documentation, and engineering references formed the foundation for an engineering-reference-based interactive digital facility developed under the SIMULXR industrial training solution.",
+      "The initial version has been delivered, and work is under way on additional training scenarios."
     ],
     role: "Engineering Reference Interpretation / Industrial 3D Production / VR Development / Systems Integration",
     tags: ["Industrial XR", "VR Training", "Oil & Gas", "Scenario-Based Training"],
@@ -116,9 +132,9 @@ export const caseStudies: Record<string, CaseStudy> = {
       { step: "03", title: "Optimize for XR", desc: "Transformed the engineering source into an experience suitable for interactive and immersive use." },
       { step: "04", title: "Build the Training Layer", desc: "Integrated interactive information, facility familiarization, and scenario-based training." },
       { step: "05", title: "System Integration", desc: "Implemented the required Hisense integration for the project." },
-      { step: "06", title: "Test & Deliver", desc: "Tested, refined, deployed, and handed over the experience as a client training solution." }
+      { step: "06", title: "Deliver & Expand", desc: "Tested, refined, and delivered the initial version. Further training scenarios are now in development." }
     ],
-    tech: { engine: "Real-Time XR Development", platform: "VR Training Environment", output: "Bilingual Interactive Digital Facility", status: "Client deployment and handover" },
+    tech: { engine: "Real-Time XR Development", platform: "VR Training Environment", output: "Bilingual Interactive Digital Facility", status: "Initial version delivered. More scenarios in development" },
     gallery: [],
     buildProcess: [
       { stage: "01", title: "CAD", description: "Physical geometry, layouts, and facility structures." },
@@ -126,7 +142,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       { stage: "03", title: "P&ID", description: "Process relationships, equipment connectivity, and plant flow." },
       { stage: "04", title: "Scenario Development", description: "Gas leakage and hazardous-atmosphere training scenarios." }
     ],
-    outcomes: { summary: "Engineering information transformed into an environment teams can enter, explore, and train within — before stepping into the real facility.", deliverablesList: ["Digital reconstruction of the OWT facility", "Interactive real-time industrial environment", "VR training and facility familiarization", "Equipment and spatial exploration", "Gas leakage scenario", "Hazardous-atmosphere training scenario", "Hisense system integration", "Bilingual experience", "Testing, QA, deployment, handover, and three-month post-delivery support"] },
+    outcomes: { summary: "Engineering information transformed into an environment teams can enter, explore, and train within — before stepping into the real facility.", deliverablesList: ["Digital reconstruction of the OWT facility", "Interactive real-time industrial environment", "VR training and facility familiarization", "Equipment and spatial exploration", "Gas leakage scenario", "Hazardous-atmosphere training scenario", "Hisense system integration", "Bilingual experience", "Tested and delivered initial version", "Additional training scenarios, in development"] },
     image: "", imageAlt: "",
     mediaPlan: {
       hero: approvedImage("owt-facility-hero", "/images/projects/SIMULXR OWT/01-owt-hero-facility.png", "Oily Water Treatment facility hero visualization", "Interactive digital facility overview", "21/9", true),
@@ -209,10 +225,8 @@ export const caseStudies: Record<string, CaseStudy> = {
         primary: { id: "taf35-training-video", type: "youtube", src: "https://www.youtube-nocookie.com/embed/4nIXgo66iuk", watchUrl: "https://youtu.be/4nIXgo66iuk", poster: "/images/projects/taf35-robot/taf35-bay-training-scene.webp", alt: "TAF35 fire-response training scenario", caption: "Training scenario walkthrough", aspectRatio: "16/9", status: "approved" },
         secondary: [
           { id: "taf35-device-motion-video", type: "youtube", src: "https://www.youtube-nocookie.com/embed/wO1K63lq-64", watchUrl: "https://youtu.be/wO1K63lq-64", poster: "/images/projects/taf35-robot/taf35-equipment-views.webp", alt: "TAF35 device animation and movement", caption: "Device animation and movement", aspectRatio: "16/9", status: "approved" },
-          approvedImage("taf35-training-team", "/images/projects/taf35-robot/taf35-training-team.webp", "TAF35 training team in the device bay", "Training context", "4/3"),
           approvedImage("taf35-safety-uniform", "/images/projects/taf35-robot/taf35-safety-uniform.webp", "TAF35 safety equipment context", "Controlled emergency-response setting", "4/3"),
           approvedImage("taf35-fire-scenario", "/images/projects/taf35-robot/taf35-fire-scenario.webp", "TAF35 fire-response scenario", "Fire-response scenario visualization", "4/3"),
-          approvedImage("taf35-vertical-view", "/images/projects/taf35-robot/taf35-vertical-view.webp", "TAF35 vertical equipment view", "Equipment orientation and access context", "4/3"),
         ],
       },
       gallery: [
@@ -256,6 +270,16 @@ export const caseStudies: Record<string, CaseStudy> = {
     buildProcess: [],
     outcomes: { summary: "A physical landmark transformed into an explorable digital experience — extending cultural discovery through immersive technology.", deliverablesList: ["Full real-time 3D environment", "Immersive VR exploration experience", "Historical information experience layer", "Meta Quest 3 application", "Testing and quality assurance", "Final deployment, handover, and three-month post-delivery support"] },
     image: "", imageAlt: "",
+    sectionLabels: {
+      overviewSubtitle: "Scope, historical setting, and spatial context of the virtual experience.",
+      overviewTag: "HERITAGE CONTEXT",
+      challengeTag: "EXPERIENCE CHALLENGE",
+      processSubtitle: "Architectural references and historical context translated into an explorable VR environment.",
+      experienceEyebrow: "IMMERSIVE HERITAGE EXPERIENCE",
+      experienceNav: "VR Experience",
+      galleryEyebrow: "PROJECT GALLERY",
+      gallerySubtitle: "Selected views of the reconstructed fort and its spaces.",
+    },
     mediaPlan: {
       hero: awaitingImage("nakhal-fort-hero", "21/9"),
       overview: [awaitingImage("nakhal-digital-reconstruction"), awaitingImage("nakhal-architectural-detail")],
@@ -299,14 +323,26 @@ export const caseStudies: Record<string, CaseStudy> = {
     outcomes: { summary: "One architectural source transformed into two experiences — cinematic communication for presentation and real-time exploration for immersion.", deliverablesList: ["Digital 3D environment", "Cinematic imagery and video sequences", "Optimized real-time environment", "VR and desktop interactive applications", "Exploration of destinations and activities", "QA, final delivery, and three-month post-delivery support"] },
     image: "/images/projects/remal-park/remal-park.jpg",
     imageAlt: "Remal Park architectural visualization",
+    sectionLabels: {
+      overviewSubtitle: "Scope, architectural source, and spatial context of the destination.",
+      overviewTag: "DESTINATION CONTEXT",
+      challengeTag: "DESIGN COMMUNICATION CHALLENGE",
+      processSubtitle: "Architectural CAD translated into cinematic visualization and an explorable real-time environment.",
+      buildEyebrow: "TWO PRODUCTION STRATEGIES",
+      buildNav: "Production",
+      experienceEyebrow: "VR & DESKTOP EXPLORATION",
+      experienceNav: "VR & Desktop",
+      galleryEyebrow: "PROJECT GALLERY",
+      gallerySubtitle: "Selected views of the destination and its environment.",
+    },
     mediaPlan: {
       hero: approvedImage("remal-hero", "/images/projects/remal-park/remal-park.jpg", "Remal Park cinematic architectural visualization", undefined, "21/9", true),
-      overview: [awaitingImage("remal-cad-source"), approvedImage("remal-high-fidelity", "/images/projects/remal-park/remal-park.jpg", "High-fidelity Remal Park destination visualization")],
+      overview: [awaitingImage("remal-cad-source"), awaitingImage("remal-high-fidelity")],
       process: [
         { id: "remal-cinematic", title: "Cinematic visualization", copy: "High-fidelity imagery developed to communicate architecture, atmosphere, landscape, and destination character.", align: "media-left", media: approvedImage("remal-cinematic-sequence", "/images/projects/remal-park/remal-park.jpg", "Remal Park cinematic visualization") },
         { id: "remal-realtime", title: "Real-time environment", copy: "A second production version prepared for responsive exploration while retaining the project’s visual identity.", align: "media-right", media: awaitingImage("remal-realtime-environment") },
       ],
-      cinematic: approvedImage("remal-cinematic-break", "/images/projects/remal-park/remal-park.jpg", "Remal Park destination visualization", undefined, "21/9"),
+      cinematic: awaitingImage("remal-cinematic-break", "21/9"),
       experience: { title: "VR and desktop exploration", copy: "The optimized environment supports direct movement through planned destinations, activities, and visitor zones.", primary: awaitingImage("remal-vr-experience"), secondary: [awaitingImage("remal-desktop-exploration"), awaitingImage("remal-activities-destinations")] },
       gallery: [approvedImage("remal-gallery-destination", "/images/projects/remal-park/remal-park.jpg", "Remal Park destination visualization"), awaitingImage("remal-gallery-vr"), awaitingImage("remal-gallery-desktop")],
     },

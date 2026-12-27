@@ -51,262 +51,116 @@
       ]
     }
   },
-  "/images/cta/afaqo-project-cta.png": {
-    "width": 1672,
-    "height": 941,
+  "/images/cta/afaqo-complex-idea.jpg": {
+    "width": 2146,
+    "height": 733,
     "hasAlpha": false,
     "category": "B — Large Editorial / Project Images",
     "variants": {
       "avif": [
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-640.avif",
+          "src": "/images/optimized/cta/afaqo-complex-idea-640.avif",
           "width": 640,
-          "bytes": 18947
+          "bytes": 22985
         },
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-960.avif",
+          "src": "/images/optimized/cta/afaqo-complex-idea-960.avif",
           "width": 960,
-          "bytes": 36458
+          "bytes": 44296
         },
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-1280.avif",
+          "src": "/images/optimized/cta/afaqo-complex-idea-1280.avif",
           "width": 1280,
-          "bytes": 55885
+          "bytes": 68904
         },
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-1440.avif",
+          "src": "/images/optimized/cta/afaqo-complex-idea-1440.avif",
           "width": 1440,
-          "bytes": 66991
+          "bytes": 81894
+        },
+        {
+          "src": "/images/optimized/cta/afaqo-complex-idea-1920.avif",
+          "width": 1920,
+          "bytes": 125699
         }
       ],
       "webp": [
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-640.webp",
+          "src": "/images/optimized/cta/afaqo-complex-idea-640.webp",
           "width": 640,
-          "bytes": 17204
+          "bytes": 22468
         },
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-960.webp",
+          "src": "/images/optimized/cta/afaqo-complex-idea-960.webp",
           "width": 960,
-          "bytes": 32910
+          "bytes": 42668
         },
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-1280.webp",
+          "src": "/images/optimized/cta/afaqo-complex-idea-1280.webp",
           "width": 1280,
-          "bytes": 49768
+          "bytes": 66388
         },
         {
-          "src": "/images/optimized/cta/afaqo-project-cta-1440.webp",
+          "src": "/images/optimized/cta/afaqo-complex-idea-1440.webp",
           "width": 1440,
-          "bytes": 59342
+          "bytes": 79188
+        },
+        {
+          "src": "/images/optimized/cta/afaqo-complex-idea-1920.webp",
+          "width": 1920,
+          "bytes": 121182
         }
       ]
     }
   },
-  "/images/cta/afaqo-project-cta.webp": {
+  "/images/hero/afaqo-hero-industrial.jpg": {
     "width": 1672,
     "height": 941,
     "hasAlpha": false,
-    "category": "B — Large Editorial / Project Images",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-640.avif",
-          "width": 640,
-          "bytes": 18947
-        },
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-960.avif",
-          "width": 960,
-          "bytes": 36458
-        },
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-1280.avif",
-          "width": 1280,
-          "bytes": 55885
-        },
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-1440.avif",
-          "width": 1440,
-          "bytes": 66991
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-640.webp",
-          "width": 640,
-          "bytes": 17204
-        },
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-960.webp",
-          "width": 960,
-          "bytes": 32910
-        },
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-1280.webp",
-          "width": 1280,
-          "bytes": 49768
-        },
-        {
-          "src": "/images/optimized/cta/afaqo-project-cta-1440.webp",
-          "width": 1440,
-          "bytes": 59342
-        }
-      ]
-    }
-  },
-  "/images/hero/afaqo-hero-desktop.jpg": {
-    "width": 1664,
-    "height": 945,
-    "hasAlpha": false,
     "category": "A — Critical / LCP",
     "variants": {
       "avif": [
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-640.avif",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-640.avif",
           "width": 640,
-          "bytes": 35345
+          "bytes": 29562
         },
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-960.avif",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-960.avif",
           "width": 960,
-          "bytes": 70507
+          "bytes": 59276
         },
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-1280.avif",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-1280.avif",
           "width": 1280,
-          "bytes": 111040
+          "bytes": 95497
         },
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-1440.avif",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-1440.avif",
           "width": 1440,
-          "bytes": 132385
+          "bytes": 115751
         }
       ],
       "webp": [
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-640.webp",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-640.webp",
           "width": 640,
-          "bytes": 31094
+          "bytes": 27686
         },
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-960.webp",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-960.webp",
           "width": 960,
-          "bytes": 60878
+          "bytes": 57170
         },
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-1280.webp",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-1280.webp",
           "width": 1280,
-          "bytes": 96316
+          "bytes": 93196
         },
         {
-          "src": "/images/optimized/hero/afaqo-hero-desktop-1440.webp",
+          "src": "/images/optimized/hero/afaqo-hero-industrial-1440.webp",
           "width": 1440,
-          "bytes": 113818
-        }
-      ]
-    }
-  },
-  "/images/hero/afaqo-hero.png": {
-    "width": 1664,
-    "height": 945,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/hero/afaqo-hero-640.avif",
-          "width": 640,
-          "bytes": 35345
-        },
-        {
-          "src": "/images/optimized/hero/afaqo-hero-960.avif",
-          "width": 960,
-          "bytes": 70507
-        },
-        {
-          "src": "/images/optimized/hero/afaqo-hero-1280.avif",
-          "width": 1280,
-          "bytes": 111040
-        },
-        {
-          "src": "/images/optimized/hero/afaqo-hero-1440.avif",
-          "width": 1440,
-          "bytes": 132385
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/hero/afaqo-hero-640.webp",
-          "width": 640,
-          "bytes": 31094
-        },
-        {
-          "src": "/images/optimized/hero/afaqo-hero-960.webp",
-          "width": 960,
-          "bytes": 60878
-        },
-        {
-          "src": "/images/optimized/hero/afaqo-hero-1280.webp",
-          "width": 1280,
-          "bytes": 96316
-        },
-        {
-          "src": "/images/optimized/hero/afaqo-hero-1440.webp",
-          "width": 1440,
-          "bytes": 113818
-        }
-      ]
-    }
-  },
-  "/images/industries/culture-heritage.png": {
-    "width": 1122,
-    "height": 1402,
-    "hasAlpha": false,
-    "category": "C — UI / Card Images",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/industries/culture-heritage-320.avif",
-          "width": 320,
-          "bytes": 28048
-        },
-        {
-          "src": "/images/optimized/industries/culture-heritage-480.avif",
-          "width": 480,
-          "bytes": 49044
-        },
-        {
-          "src": "/images/optimized/industries/culture-heritage-640.avif",
-          "width": 640,
-          "bytes": 70539
-        },
-        {
-          "src": "/images/optimized/industries/culture-heritage-960.avif",
-          "width": 960,
-          "bytes": 115404
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/industries/culture-heritage-320.webp",
-          "width": 320,
-          "bytes": 26810
-        },
-        {
-          "src": "/images/optimized/industries/culture-heritage-480.webp",
-          "width": 480,
-          "bytes": 47178
-        },
-        {
-          "src": "/images/optimized/industries/culture-heritage-640.webp",
-          "width": 640,
-          "bytes": 69380
-        },
-        {
-          "src": "/images/optimized/industries/culture-heritage-960.webp",
-          "width": 960,
-          "bytes": 113998
+          "bytes": 112804
         }
       ]
     }
@@ -363,58 +217,6 @@
       ]
     }
   },
-  "/images/industries/education.png": {
-    "width": 1122,
-    "height": 1402,
-    "hasAlpha": false,
-    "category": "C — UI / Card Images",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/industries/education-320.avif",
-          "width": 320,
-          "bytes": 38060
-        },
-        {
-          "src": "/images/optimized/industries/education-480.avif",
-          "width": 480,
-          "bytes": 68594
-        },
-        {
-          "src": "/images/optimized/industries/education-640.avif",
-          "width": 640,
-          "bytes": 101916
-        },
-        {
-          "src": "/images/optimized/industries/education-960.avif",
-          "width": 960,
-          "bytes": 169552
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/industries/education-320.webp",
-          "width": 320,
-          "bytes": 34608
-        },
-        {
-          "src": "/images/optimized/industries/education-480.webp",
-          "width": 480,
-          "bytes": 62228
-        },
-        {
-          "src": "/images/optimized/industries/education-640.webp",
-          "width": 640,
-          "bytes": 95278
-        },
-        {
-          "src": "/images/optimized/industries/education-960.webp",
-          "width": 960,
-          "bytes": 159428
-        }
-      ]
-    }
-  },
   "/images/industries/education.webp": {
     "width": 1122,
     "height": 1402,
@@ -463,58 +265,6 @@
           "src": "/images/optimized/industries/education-960.webp",
           "width": 960,
           "bytes": 159428
-        }
-      ]
-    }
-  },
-  "/images/industries/manufacturing.png": {
-    "width": 1122,
-    "height": 1402,
-    "hasAlpha": false,
-    "category": "C — UI / Card Images",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/industries/manufacturing-320.avif",
-          "width": 320,
-          "bytes": 52597
-        },
-        {
-          "src": "/images/optimized/industries/manufacturing-480.avif",
-          "width": 480,
-          "bytes": 99810
-        },
-        {
-          "src": "/images/optimized/industries/manufacturing-640.avif",
-          "width": 640,
-          "bytes": 147016
-        },
-        {
-          "src": "/images/optimized/industries/manufacturing-960.avif",
-          "width": 960,
-          "bytes": 238784
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/industries/manufacturing-320.webp",
-          "width": 320,
-          "bytes": 48702
-        },
-        {
-          "src": "/images/optimized/industries/manufacturing-480.webp",
-          "width": 480,
-          "bytes": 95050
-        },
-        {
-          "src": "/images/optimized/industries/manufacturing-640.webp",
-          "width": 640,
-          "bytes": 144262
-        },
-        {
-          "src": "/images/optimized/industries/manufacturing-960.webp",
-          "width": 960,
-          "bytes": 246098
         }
       ]
     }
@@ -571,58 +321,6 @@
       ]
     }
   },
-  "/images/industries/oil-gas.png": {
-    "width": 1122,
-    "height": 1402,
-    "hasAlpha": false,
-    "category": "C — UI / Card Images",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/industries/oil-gas-320.avif",
-          "width": 320,
-          "bytes": 44033
-        },
-        {
-          "src": "/images/optimized/industries/oil-gas-480.avif",
-          "width": 480,
-          "bytes": 89265
-        },
-        {
-          "src": "/images/optimized/industries/oil-gas-640.avif",
-          "width": 640,
-          "bytes": 142433
-        },
-        {
-          "src": "/images/optimized/industries/oil-gas-960.avif",
-          "width": 960,
-          "bytes": 257754
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/industries/oil-gas-320.webp",
-          "width": 320,
-          "bytes": 37398
-        },
-        {
-          "src": "/images/optimized/industries/oil-gas-480.webp",
-          "width": 480,
-          "bytes": 78020
-        },
-        {
-          "src": "/images/optimized/industries/oil-gas-640.webp",
-          "width": 640,
-          "bytes": 128282
-        },
-        {
-          "src": "/images/optimized/industries/oil-gas-960.webp",
-          "width": 960,
-          "bytes": 243890
-        }
-      ]
-    }
-  },
   "/images/industries/oil-gas.webp": {
     "width": 1122,
     "height": 1402,
@@ -675,54 +373,834 @@
       ]
     }
   },
-  "/images/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5.png": {
-    "width": 1716,
-    "height": 916,
+  "/images/projects/SIMULXR OWT/01-owt-hero-facility.png": {
+    "width": 1672,
+    "height": 941,
     "hasAlpha": false,
     "category": "A — Critical / LCP",
     "variants": {
       "avif": [
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-640.avif",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-640.avif",
           "width": 640,
-          "bytes": 55204
+          "bytes": 56267
         },
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-960.avif",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-960.avif",
           "width": 960,
-          "bytes": 103000
+          "bytes": 111528
         },
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-1280.avif",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-1280.avif",
           "width": 1280,
-          "bytes": 157981
+          "bytes": 155710
         },
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-1440.avif",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-1440.avif",
           "width": 1440,
-          "bytes": 184137
+          "bytes": 182911
         }
       ],
       "webp": [
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-640.webp",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-640.webp",
           "width": 640,
-          "bytes": 53610
+          "bytes": 50916
         },
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-960.webp",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-960.webp",
           "width": 960,
-          "bytes": 99204
+          "bytes": 95396
         },
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-1280.webp",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-1280.webp",
           "width": 1280,
-          "bytes": 153444
+          "bytes": 141824
         },
         {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/206bf61e-cb4e-4aba-a60a-483ff213b4e5-1440.webp",
+          "src": "/images/optimized/projects/SIMULXR OWT/01-owt-hero-facility-1440.webp",
           "width": 1440,
-          "bytes": 182190
+          "bytes": 167066
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/02-owt-interactive-facility-ui.png": {
+    "width": 1779,
+    "height": 884,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-640.avif",
+          "width": 640,
+          "bytes": 50260
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-960.avif",
+          "width": 960,
+          "bytes": 94314
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-1280.avif",
+          "width": 1280,
+          "bytes": 144443
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-1440.avif",
+          "width": 1440,
+          "bytes": 168367
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-640.webp",
+          "width": 640,
+          "bytes": 48000
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-960.webp",
+          "width": 960,
+          "bytes": 91498
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-1280.webp",
+          "width": 1280,
+          "bytes": 140908
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/02-owt-interactive-facility-ui-1440.webp",
+          "width": 1440,
+          "bytes": 167780
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/03-owt-engineering-pid-reference.png": {
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-640.avif",
+          "width": 640,
+          "bytes": 56744
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-960.avif",
+          "width": 960,
+          "bytes": 112838
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-1280.avif",
+          "width": 1280,
+          "bytes": 179005
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-1440.avif",
+          "width": 1440,
+          "bytes": 216730
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-640.webp",
+          "width": 640,
+          "bytes": 57124
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-960.webp",
+          "width": 960,
+          "bytes": 114276
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-1280.webp",
+          "width": 1280,
+          "bytes": 180490
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/03-owt-engineering-pid-reference-1440.webp",
+          "width": 1440,
+          "bytes": 219324
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/04-owt-site-masterplan-top-view.png": {
+    "width": 1590,
+    "height": 989,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-640.avif",
+          "width": 640,
+          "bytes": 72156
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-960.avif",
+          "width": 960,
+          "bytes": 150320
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-1280.avif",
+          "width": 1280,
+          "bytes": 237841
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-1440.avif",
+          "width": 1440,
+          "bytes": 280870
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-640.webp",
+          "width": 640,
+          "bytes": 65106
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-960.webp",
+          "width": 960,
+          "bytes": 134418
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-1280.webp",
+          "width": 1280,
+          "bytes": 217762
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/04-owt-site-masterplan-top-view-1440.webp",
+          "width": 1440,
+          "bytes": 260328
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/05-owt-facility-overview.png": {
+    "width": 1706,
+    "height": 922,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-640.avif",
+          "width": 640,
+          "bytes": 51709
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-960.avif",
+          "width": 960,
+          "bytes": 100344
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-1280.avif",
+          "width": 1280,
+          "bytes": 156869
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-1440.avif",
+          "width": 1440,
+          "bytes": 185445
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-640.webp",
+          "width": 640,
+          "bytes": 47996
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-960.webp",
+          "width": 960,
+          "bytes": 93526
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-1280.webp",
+          "width": 1280,
+          "bytes": 145240
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/05-owt-facility-overview-1440.webp",
+          "width": 1440,
+          "bytes": 174146
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/06-owt-storage-and-process-tanks.png": {
+    "width": 1779,
+    "height": 884,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-640.avif",
+          "width": 640,
+          "bytes": 40017
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-960.avif",
+          "width": 960,
+          "bytes": 76262
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-1280.avif",
+          "width": 1280,
+          "bytes": 120405
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-1440.avif",
+          "width": 1440,
+          "bytes": 141658
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-640.webp",
+          "width": 640,
+          "bytes": 37236
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-960.webp",
+          "width": 960,
+          "bytes": 72630
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-1280.webp",
+          "width": 1280,
+          "bytes": 116792
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/06-owt-storage-and-process-tanks-1440.webp",
+          "width": 1440,
+          "bytes": 138950
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/08-owt-treatment-skid.png": {
+    "width": 1555,
+    "height": 1012,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-640.avif",
+          "width": 640,
+          "bytes": 63171
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-960.avif",
+          "width": 960,
+          "bytes": 120313
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-1280.avif",
+          "width": 1280,
+          "bytes": 181530
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-1440.avif",
+          "width": 1440,
+          "bytes": 213887
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-640.webp",
+          "width": 640,
+          "bytes": 58256
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-960.webp",
+          "width": 960,
+          "bytes": 108196
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-1280.webp",
+          "width": 1280,
+          "bytes": 168870
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/08-owt-treatment-skid-1440.webp",
+          "width": 1440,
+          "bytes": 198536
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/09-owt-pump-area-overview.png": {
+    "width": 1607,
+    "height": 979,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-640.avif",
+          "width": 640,
+          "bytes": 58231
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-960.avif",
+          "width": 960,
+          "bytes": 112750
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-1280.avif",
+          "width": 1280,
+          "bytes": 170033
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-1440.avif",
+          "width": 1440,
+          "bytes": 196494
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-640.webp",
+          "width": 640,
+          "bytes": 54494
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-960.webp",
+          "width": 960,
+          "bytes": 105404
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-1280.webp",
+          "width": 1280,
+          "bytes": 161444
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/09-owt-pump-area-overview-1440.webp",
+          "width": 1440,
+          "bytes": 190938
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/10-owt-booster-pump-system.png": {
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-640.avif",
+          "width": 640,
+          "bytes": 69544
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-960.avif",
+          "width": 960,
+          "bytes": 144689
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-1280.avif",
+          "width": 1280,
+          "bytes": 229161
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-1440.avif",
+          "width": 1440,
+          "bytes": 274084
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-640.webp",
+          "width": 640,
+          "bytes": 65510
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-960.webp",
+          "width": 960,
+          "bytes": 133106
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-1280.webp",
+          "width": 1280,
+          "bytes": 215102
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/10-owt-booster-pump-system-1440.webp",
+          "width": 1440,
+          "bytes": 257614
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/11-owt-process-line-and-pumps.png": {
+    "width": 1634,
+    "height": 963,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-640.avif",
+          "width": 640,
+          "bytes": 48225
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-960.avif",
+          "width": 960,
+          "bytes": 85931
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-1280.avif",
+          "width": 1280,
+          "bytes": 124000
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-1440.avif",
+          "width": 1440,
+          "bytes": 144890
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-640.webp",
+          "width": 640,
+          "bytes": 43292
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-960.webp",
+          "width": 960,
+          "bytes": 78020
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-1280.webp",
+          "width": 1280,
+          "bytes": 115222
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/11-owt-process-line-and-pumps-1440.webp",
+          "width": 1440,
+          "bytes": 133886
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/12-owt-valve-interaction.png": {
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-640.avif",
+          "width": 640,
+          "bytes": 49675
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-960.avif",
+          "width": 960,
+          "bytes": 92505
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-1280.avif",
+          "width": 1280,
+          "bytes": 137061
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-1440.avif",
+          "width": 1440,
+          "bytes": 159688
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-640.webp",
+          "width": 640,
+          "bytes": 47854
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-960.webp",
+          "width": 960,
+          "bytes": 89554
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-1280.webp",
+          "width": 1280,
+          "bytes": 134056
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/12-owt-valve-interaction-1440.webp",
+          "width": 1440,
+          "bytes": 158560
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/13-owt-valve-inspection-exploded.png": {
+    "width": 1690,
+    "height": 931,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-640.avif",
+          "width": 640,
+          "bytes": 52210
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-960.avif",
+          "width": 960,
+          "bytes": 96888
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-1280.avif",
+          "width": 1280,
+          "bytes": 140541
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-1440.avif",
+          "width": 1440,
+          "bytes": 162488
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-640.webp",
+          "width": 640,
+          "bytes": 50684
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-960.webp",
+          "width": 960,
+          "bytes": 91238
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-1280.webp",
+          "width": 1280,
+          "bytes": 135418
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/13-owt-valve-inspection-exploded-1440.webp",
+          "width": 1440,
+          "bytes": 156976
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/CPI Clarifier Shot.png": {
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-640.avif",
+          "width": 640,
+          "bytes": 69789
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-960.avif",
+          "width": 960,
+          "bytes": 132510
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-1280.avif",
+          "width": 1280,
+          "bytes": 197714
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-1440.avif",
+          "width": 1440,
+          "bytes": 230456
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-640.webp",
+          "width": 640,
+          "bytes": 67750
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-960.webp",
+          "width": 960,
+          "bytes": 131414
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-1280.webp",
+          "width": 1280,
+          "bytes": 202192
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/CPI Clarifier Shot-1440.webp",
+          "width": 1440,
+          "bytes": 236276
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/Gas Leak Training ScenarioW.png": {
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-640.avif",
+          "width": 640,
+          "bytes": 44228
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-960.avif",
+          "width": 960,
+          "bytes": 84941
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-1280.avif",
+          "width": 1280,
+          "bytes": 129950
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-1440.avif",
+          "width": 1440,
+          "bytes": 153023
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-640.webp",
+          "width": 640,
+          "bytes": 41812
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-960.webp",
+          "width": 960,
+          "bytes": 78622
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-1280.webp",
+          "width": 1280,
+          "bytes": 121918
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Gas Leak Training ScenarioW-1440.webp",
+          "width": 1440,
+          "bytes": 138632
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario.png": {
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-640.avif",
+          "width": 640,
+          "bytes": 63387
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-960.avif",
+          "width": 960,
+          "bytes": 117101
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-1280.avif",
+          "width": 1280,
+          "bytes": 172357
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-1440.avif",
+          "width": 1440,
+          "bytes": 202722
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-640.webp",
+          "width": 640,
+          "bytes": 60878
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-960.webp",
+          "width": 960,
+          "bytes": 113214
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-1280.webp",
+          "width": 1280,
+          "bytes": 171648
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/Hazardous Atmosphere  Suffocation Scenario-1440.webp",
+          "width": 1440,
+          "bytes": 200576
+        }
+      ]
+    }
+  },
+  "/images/projects/SIMULXR OWT/VR User Interaction Shot.png": {
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-640.avif",
+          "width": 640,
+          "bytes": 52638
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-960.avif",
+          "width": 960,
+          "bytes": 99653
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-1280.avif",
+          "width": 1280,
+          "bytes": 149645
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-1440.avif",
+          "width": 1440,
+          "bytes": 176792
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-640.webp",
+          "width": 640,
+          "bytes": 52116
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-960.webp",
+          "width": 960,
+          "bytes": 95646
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-1280.webp",
+          "width": 1280,
+          "bytes": 148596
+        },
+        {
+          "src": "/images/optimized/projects/SIMULXR OWT/VR User Interaction Shot-1440.webp",
+          "width": 1440,
+          "bytes": 176120
         }
       ]
     }
@@ -1049,120 +1527,6 @@
       ]
     }
   },
-  "/images/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1).png": {
-    "width": 1672,
-    "height": 941,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-640.avif",
-          "width": 640,
-          "bytes": 66110
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-960.avif",
-          "width": 960,
-          "bytes": 144283
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-1280.avif",
-          "width": 1280,
-          "bytes": 238061
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-1440.avif",
-          "width": 1440,
-          "bytes": 287126
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-640.webp",
-          "width": 640,
-          "bytes": 64446
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-960.webp",
-          "width": 960,
-          "bytes": 144148
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-1280.webp",
-          "width": 1280,
-          "bytes": 239866
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/9953640f-938f-4749-8689-6e58c871abc6 (1)-1440.webp",
-          "width": 1440,
-          "bytes": 291356
-        }
-      ]
-    }
-  },
-  "/images/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000.jpg": {
-    "width": 2560,
-    "height": 1440,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-640.avif",
-          "width": 640,
-          "bytes": 43660
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-960.avif",
-          "width": 960,
-          "bytes": 76175
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-1280.avif",
-          "width": 1280,
-          "bytes": 114712
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-1440.avif",
-          "width": 1440,
-          "bytes": 130551
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-1920.avif",
-          "width": 1920,
-          "bytes": 197921
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-640.webp",
-          "width": 640,
-          "bytes": 39708
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-960.webp",
-          "width": 960,
-          "bytes": 70384
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-1280.webp",
-          "width": 1280,
-          "bytes": 109348
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-1440.webp",
-          "width": 1440,
-          "bytes": 122238
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/Copy of Image Sequence_002_0000-1920.webp",
-          "width": 1920,
-          "bytes": 176576
-        }
-      ]
-    }
-  },
   "/images/projects/industrial-training/oil and gas/Image Sequence_001_0000.jpg": {
     "width": 2560,
     "height": 1440,
@@ -1373,58 +1737,6 @@
       ]
     }
   },
-  "/images/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109.png": {
-    "width": 1536,
-    "height": 1024,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-640.avif",
-          "width": 640,
-          "bytes": 42300
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-960.avif",
-          "width": 960,
-          "bytes": 79166
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-1280.avif",
-          "width": 1280,
-          "bytes": 121117
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-1440.avif",
-          "width": 1440,
-          "bytes": 145821
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-640.webp",
-          "width": 640,
-          "bytes": 47636
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-960.webp",
-          "width": 960,
-          "bytes": 86940
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-1280.webp",
-          "width": 1280,
-          "bytes": 128392
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ea9d0fc6-f346-42f3-8663-dcde7fb0f109-1440.webp",
-          "width": 1440,
-          "bytes": 150734
-        }
-      ]
-    }
-  },
   "/images/projects/industrial-training/oil and gas/efb53474-9b4b-4db3-a3eb-18053181c2ca.png": {
     "width": 1701,
     "height": 924,
@@ -1577,58 +1889,6 @@
           "src": "/images/optimized/projects/industrial-training/oil and gas/fc3f5f13-4e7f-4d91-85b7-110f8d37f1f9-1440.webp",
           "width": 1440,
           "bytes": 131684
-        }
-      ]
-    }
-  },
-  "/images/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a.png": {
-    "width": 1672,
-    "height": 941,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-640.avif",
-          "width": 640,
-          "bytes": 47499
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-960.avif",
-          "width": 960,
-          "bytes": 84508
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-1280.avif",
-          "width": 1280,
-          "bytes": 125745
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-1440.avif",
-          "width": 1440,
-          "bytes": 143550
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-640.webp",
-          "width": 640,
-          "bytes": 45072
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-960.webp",
-          "width": 960,
-          "bytes": 78398
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-1280.webp",
-          "width": 1280,
-          "bytes": 114354
-        },
-        {
-          "src": "/images/optimized/projects/industrial-training/oil and gas/ff610854-536e-48fa-8fae-347663288d0a-1440.webp",
-          "width": 1440,
-          "bytes": 131742
         }
       ]
     }
@@ -2155,58 +2415,6 @@
       ]
     }
   },
-  "/images/projects/taf35-robot/taf35-training-team.webp": {
-    "width": 1609,
-    "height": 978,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-640.avif",
-          "width": 640,
-          "bytes": 45807
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-960.avif",
-          "width": 960,
-          "bytes": 86346
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-1280.avif",
-          "width": 1280,
-          "bytes": 129591
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-1440.avif",
-          "width": 1440,
-          "bytes": 151691
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-640.webp",
-          "width": 640,
-          "bytes": 40334
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-960.webp",
-          "width": 960,
-          "bytes": 76462
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-1280.webp",
-          "width": 1280,
-          "bytes": 109582
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-training-team-1440.webp",
-          "width": 1440,
-          "bytes": 130168
-        }
-      ]
-    }
-  },
   "/images/projects/taf35-robot/taf35-vehicle-bay.webp": {
     "width": 1394,
     "height": 1128,
@@ -2245,38 +2453,6 @@
           "src": "/images/optimized/projects/taf35-robot/taf35-vehicle-bay-1280.webp",
           "width": 1280,
           "bytes": 110764
-        }
-      ]
-    }
-  },
-  "/images/projects/taf35-robot/taf35-vertical-view.webp": {
-    "width": 1014,
-    "height": 1550,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-vertical-view-640.avif",
-          "width": 640,
-          "bytes": 76085
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-vertical-view-960.avif",
-          "width": 960,
-          "bytes": 127544
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-vertical-view-640.webp",
-          "width": 640,
-          "bytes": 62492
-        },
-        {
-          "src": "/images/optimized/projects/taf35-robot/taf35-vertical-view-960.webp",
-          "width": 960,
-          "bytes": 108646
         }
       ]
     }
@@ -2665,68 +2841,6 @@
       ]
     }
   },
-  "/images/services/afaqo-services-hero.png": {
-    "width": 2560,
-    "height": 1440,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-640.avif",
-          "width": 640,
-          "bytes": 40546
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-960.avif",
-          "width": 960,
-          "bytes": 74757
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-1280.avif",
-          "width": 1280,
-          "bytes": 110220
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-1440.avif",
-          "width": 1440,
-          "bytes": 127601
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-1920.avif",
-          "width": 1920,
-          "bytes": 177552
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-640.webp",
-          "width": 640,
-          "bytes": 37918
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-960.webp",
-          "width": 960,
-          "bytes": 71228
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-1280.webp",
-          "width": 1280,
-          "bytes": 106126
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-1440.webp",
-          "width": 1440,
-          "bytes": 124582
-        },
-        {
-          "src": "/images/optimized/services/afaqo-services-hero-1920.webp",
-          "width": 1920,
-          "bytes": 176496
-        }
-      ]
-    }
-  },
   "/images/services/afaqo-services-hero.webp": {
     "width": 2560,
     "height": 1440,
@@ -2789,54 +2903,54 @@
       ]
     }
   },
-  "/images/technology/technology-ai-bg.png": {
-    "width": 1921,
-    "height": 819,
+  "/images/services/extended-reality.jpg": {
+    "width": 1122,
+    "height": 1402,
     "hasAlpha": false,
     "category": "C — UI / Card Images",
     "variants": {
       "avif": [
         {
-          "src": "/images/optimized/technology/technology-ai-bg-320.avif",
+          "src": "/images/optimized/services/extended-reality-320.avif",
           "width": 320,
-          "bytes": 1849
+          "bytes": 18516
         },
         {
-          "src": "/images/optimized/technology/technology-ai-bg-480.avif",
+          "src": "/images/optimized/services/extended-reality-480.avif",
           "width": 480,
-          "bytes": 3126
+          "bytes": 36273
         },
         {
-          "src": "/images/optimized/technology/technology-ai-bg-640.avif",
+          "src": "/images/optimized/services/extended-reality-640.avif",
           "width": 640,
-          "bytes": 4622
+          "bytes": 58597
         },
         {
-          "src": "/images/optimized/technology/technology-ai-bg-960.avif",
+          "src": "/images/optimized/services/extended-reality-960.avif",
           "width": 960,
-          "bytes": 7622
+          "bytes": 113201
         }
       ],
       "webp": [
         {
-          "src": "/images/optimized/technology/technology-ai-bg-320.webp",
+          "src": "/images/optimized/services/extended-reality-320.webp",
           "width": 320,
-          "bytes": 1680
+          "bytes": 17610
         },
         {
-          "src": "/images/optimized/technology/technology-ai-bg-480.webp",
+          "src": "/images/optimized/services/extended-reality-480.webp",
           "width": 480,
-          "bytes": 2966
+          "bytes": 33692
         },
         {
-          "src": "/images/optimized/technology/technology-ai-bg-640.webp",
+          "src": "/images/optimized/services/extended-reality-640.webp",
           "width": 640,
-          "bytes": 4628
+          "bytes": 54302
         },
         {
-          "src": "/images/optimized/technology/technology-ai-bg-960.webp",
+          "src": "/images/optimized/services/extended-reality-960.webp",
           "width": 960,
-          "bytes": 8340
+          "bytes": 107834
         }
       ]
     }
@@ -2889,58 +3003,6 @@
           "src": "/images/optimized/technology/technology-ai-bg-960.webp",
           "width": 960,
           "bytes": 8340
-        }
-      ]
-    }
-  },
-  "/images/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1.png": {
-    "width": 1672,
-    "height": 941,
-    "hasAlpha": false,
-    "category": "A — Critical / LCP",
-    "variants": {
-      "avif": [
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-640.avif",
-          "width": 640,
-          "bytes": 39454
-        },
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-960.avif",
-          "width": 960,
-          "bytes": 80540
-        },
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-1280.avif",
-          "width": 1280,
-          "bytes": 125020
-        },
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-1440.avif",
-          "width": 1440,
-          "bytes": 148630
-        }
-      ],
-      "webp": [
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-640.webp",
-          "width": 640,
-          "bytes": 35988
-        },
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-960.webp",
-          "width": 960,
-          "bytes": 72700
-        },
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-1280.webp",
-          "width": 1280,
-          "bytes": 117734
-        },
-        {
-          "src": "/images/optimized/work/f04c8f39-4c50-4a5c-8e67-b4889851fab1-1440.webp",
-          "width": 1440,
-          "bytes": 137356
         }
       ]
     }

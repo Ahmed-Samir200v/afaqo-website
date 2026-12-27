@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { breadcrumbNode, pageMetadata, socialImages, webPageNode } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { S01Hero } from "@/components/sections/simulxr/S01Hero";
@@ -13,43 +15,27 @@ import { S09Pilot } from "@/components/sections/simulxr/S09Pilot";
 import { S10PoweredByAfaqo } from "@/components/sections/simulxr/S10PoweredByAfaqo";
 import styles from "@/components/sections/simulxr/Simulxr.module.css";
 
-export const metadata: Metadata = {
-  title: "SIMULXR | Industrial Simulation & Immersive Workforce Training | AFAQO",
-  description:
-    "SIMULXR transforms real industrial facilities, equipment, and operational procedures into interactive training environments where teams learn, practice and prepare before entering the real operation.",
-  alternates: {
-    canonical: "https://afaqo.tech/simulxr/",
-  },
-  openGraph: {
-    title: "SIMULXR — Before It Happens | An AFAQO Industrial Solution",
-    description:
-      "Transform real facilities, equipment, and operational procedures into interactive training environments.",
-    url: "https://afaqo.tech/simulxr/",
-    siteName: "AFAQO",
-    images: [
-      {
-        url: "/images/SIMULXR/Simulxr-Hero.png",
-        width: 1200,
-        height: 630,
-        alt: "SIMULXR Industrial Simulation & Immersive Workforce Training",
-      },
-    ],
-    locale: "en_US",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "SIMULXR — Before It Happens | AFAQO",
-    description:
-      "Industrial Simulation & Immersive Workforce Training for complex industrial operations.",
-    images: ["/images/SIMULXR/Simulxr-Hero.png"],
-  },
-};
+const title = "SIMULXR by AFAQO | Industrial & Oil and Gas XR Training";
+const description =
+  "SIMULXR turns industrial facilities, equipment and procedures into interactive XR training environments where teams practice before entering the real operation.";
+
+export const metadata: Metadata = pageMetadata({
+  title,
+  description,
+  path: "/simulxr/",
+  image: socialImages.simulxr,
+});
 
 export default function SimulxrPage() {
   return (
     <div className={styles.simulxrPage}>
       {/* S00: Route Header (Unified AFAQO Navigation) */}
+      <JsonLd
+        graph={[
+          webPageNode({ name: title, description, path: "/simulxr/" }),
+          breadcrumbNode([{ name: "Home", path: "/" }, { name: "SIMULXR", path: "/simulxr/" }]),
+        ]}
+      />
       <Header />
 
       {/* Main Content Landmark with Skip-To Anchor */}

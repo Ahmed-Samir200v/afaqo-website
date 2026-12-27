@@ -9,7 +9,7 @@ description: "Apply for GSAP, ScrollTrigger, pointer effects, transitions, Splin
 
 Primary authored motion uses GSAP `3.15.0` with ScrollTrigger. The desired character is smooth, premium, controlled, and purposeful. Motion must clarify hierarchy, progression, spatial relationships, or feedback; it must never become visual noise.
 
-The baseline also includes CSS transitions, pointer-driven effects, a custom WebGL canvas effect, and Spline scenes. Preserve each technology's current responsibility unless an approved implementation requires a change.
+The baseline also includes CSS transitions and pointer-driven effects. The WebGL canvas effect and Spline scenes were removed. Preserve each technology's current responsibility unless an approved implementation requires a change.
 
 The project currently uses valid direct GSAP patterns, including `gsap.context()`, `gsap.matchMedia()`, and explicit cleanup. Evaluate lifecycle correctness from behavior, scope, cleanup, and implementation quality. Do not require migration to `@gsap/react` or `useGSAP`; such a migration needs an independently approved reason and demonstrated benefit.
 

@@ -562,7 +562,7 @@
 
 .sectionNavLinkActive {
   color: var(--cs-blue-500);
-  background-color: rgba(8, 102, 255, 0.08);
+  background-color: rgba(8, 102, 255, 0.04);
   border-color: rgba(8, 102, 255, 0.20);
   font-weight: 600;
 }
@@ -965,7 +965,7 @@
   letter-spacing: 0.12em;
   padding: 0.25rem 0.6rem;
   border-radius: var(--cs-radius-pill);
-  background-color: rgba(8, 102, 255, 0.08);
+  background-color: rgba(8, 102, 255, 0.04);
   color: var(--cs-blue-500);
 }
 
@@ -1048,7 +1048,7 @@
   letter-spacing: 0.12em;
   padding: 0.25rem 0.6rem;
   border-radius: var(--cs-radius-pill);
-  background-color: rgba(8, 102, 255, 0.08);
+  background-color: rgba(8, 102, 255, 0.04);
   color: var(--cs-blue-500);
 }
 
@@ -2030,6 +2030,11 @@
 
 .mediaProcessRow.mediaRight > :first-child {
   order: 2;
+}
+
+/* Chapter without approved media: copy uses the full row instead of facing an empty frame. */
+.mediaProcessRow.mediaProcessRowTextOnly {
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .mediaProcessFrameWrap {

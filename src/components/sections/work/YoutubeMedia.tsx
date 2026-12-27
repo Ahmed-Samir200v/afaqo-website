@@ -60,7 +60,7 @@ export function YoutubeMedia({ src, watchUrl, poster, title }: YoutubeMediaProps
           href={watchUrl}
           target="_blank"
           rel="noreferrer"
-          aria-label={`Watch ${title} on YouTube (opens in new tab)`}
+          aria-label={`Watch on YouTube: ${title} (opens in new tab)`}
         >
           <span>Watch on YouTube</span>
           <CaseStudyIcon kind="arrow-up-right" size={14} />

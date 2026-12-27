@@ -196,7 +196,7 @@ export function S04HowItWorks() {
             <article key={step.number} className={styles.mobileWorkflowCard}>
               <div className={styles.mobileStepHeader}>
                 <span className={styles.mobileStepNumber}>{step.number}</span>
-                <h4 className={styles.mobileStepTitle}>{step.title}</h4>
+                <h3 className={styles.mobileStepTitle}>{step.title}</h3>
               </div>
               <p className={styles.mobileStepSummary}>{step.summary}</p>
               <p className={styles.mobileStepDesc}>{step.description}</p>

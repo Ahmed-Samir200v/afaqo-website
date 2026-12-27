@@ -8,10 +8,10 @@ globs: "src/**/*.ts, src/**/*.tsx, src/**/*.css, next.config.*, tsconfig*.json, 
 
 ## Verified stack
 
-- Next.js `16.4.2`, App Router
+- Next.js `16.5.3`, App Router
 - React and React DOM `19.3.0`
 - TypeScript `5.9.3` in strict, no-emit mode
-- Tailwind CSS `4.3.3` via `@import "tailwindcss"` and `@tailwindcss/turbopack`
+- CSS Modules, global CSS custom properties and inline styles. No utility framework
 - npm with `package-lock.json`
 - Path alias: `@/*` -> `src/*`
 - Next.js Cache Components and partial prefetching are enabled
@@ -40,7 +40,7 @@ Keep content in existing content modules when it is already data-driven. Preserv
 - Use `next/image` for project imagery unless a verified technical constraint prevents it. Supply accurate `alt`, dimensions or `fill`, and responsive `sizes`; reserve priority loading for true above-the-fold/LCP media.
 - Use `next/link` for internal navigation.
 - Reuse global CSS variables and established styles. A new token or styling method requires a clear gap and consistent naming.
-- Treat Tailwind as available, not mandatory. Match the surrounding file's established style rather than rewriting it during unrelated work. Do not normalize or consolidate the project's multiple styling approaches without explicit approval and demonstrated benefit.
+- Match the surrounding file's established style rather than rewriting it during unrelated work. Do not normalize or consolidate the project's multiple styling approaches without explicit approval and demonstrated benefit.
 - Preserve the responsive model: fluid `clamp()` sizing plus existing breakpoints around 640, 768, 900, 1024, and 1080 pixels where locally established.
 - Do not encode essential interaction only in hover or pointer motion. Touch and keyboard paths must remain complete.
 - Keep imports, files, and component names aligned with the current domain structure.

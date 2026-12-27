@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { pageMetadata, webPageNode } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { H01Hero } from "@/components/sections/home/H01-Hero";
@@ -11,48 +13,25 @@ import { H07TechnologyAI } from "@/components/sections/home/H07-TechnologyAI";
 import { H09SimulXR } from "@/components/sections/home/H09-SimulXR";
 import { H10FinalCTA } from "@/components/sections/home/H10-FinalCTA";
 
-export const metadata: Metadata = {
-  title: "AFAQO | XR, Interactive 3D & Immersive Technology",
-  description:
-    "AFAQO combines experience design, interactive 3D and real-time technology to create immersive digital solutions for industry, learning and enterprise.",
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    title: "AFAQO | XR, Interactive 3D & Immersive Technology",
-    description:
-      "AFAQO combines experience design, interactive 3D and real-time technology to create immersive digital solutions for industry, learning and enterprise.",
-    url: "/",
-  },
-};
+const title = "AFAQO | XR, Interactive 3D & Immersive Technology";
+const description =
+  "AFAQO combines experience design, interactive 3D and real-time technology to create immersive digital solutions for industry, learning and enterprise.";
+
+export const metadata: Metadata = pageMetadata({
+  title,
+  description,
+  path: "/",
+});
 
 export default function Home() {
   return (
     <div style={{ position: "relative", minHeight: "100vh", backgroundColor: "var(--color-canvas-dark)" }}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@graph": [
-              {
-                "@type": "Organization",
-                name: "AFAQO",
-                url: "https://afaqo.tech",
-                logo: "https://afaqo.tech/brand/afaqo-logo-dark.svg",
-                description:
-                  "AFAQO creates immersive digital experiences through experience design, interactive 3D and real-time technology.",
-              },
-              {
-                "@type": "WebSite",
-                name: "AFAQO",
-                url: "https://afaqo.tech",
-              },
-            ],
-          }),
-        }}
-      />
       {/* Global Production Floating Glass Header */}
+      <JsonLd
+        graph={[
+          webPageNode({ name: title, description, path: "/" }),
+        ]}
+      />
       <Header />
 
       {/* Main Page Landmark Containing Homepage Sections */}

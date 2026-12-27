@@ -158,14 +158,15 @@ export function MidPageCTA() {
       >
         <ResponsiveImage
           ref={imageRef}
-          src="/images/cta/afaqo-project-cta.webp"
-          alt="AFAQO architectural visionary skyline collaboration"
+          src="/images/cta/afaqo-complex-idea.jpg"
+          alt="A person facing a curved display of industrial, cultural, architectural and training experiences"
           fill
           sizes="100vw"
           className="cta-bg-image"
           style={{
             objectFit: "cover",
-            objectPosition: "62% center",
+            // The artwork carries its own labels; this framing keeps them clear of the headline.
+            objectPosition: "22% 100%",
           }}
         />
 
@@ -341,7 +342,7 @@ export function MidPageCTA() {
             height: clamp(580px, 86vh, 680px) !important;
           }
           .cta-bg-image {
-            object-position: 72% center !important;
+            object-position: 32% center !important;
           }
         }
       `}</style>
