@@ -160,6 +160,8 @@ const FEATURED_PROJECTS: FeaturedProject[] = [
     caption: "An immersive heritage experience for Meta Quest 3.",
     description: "A historic landmark transformed into an explorable environment for spatial discovery and historical learning.",
     tags: ["VR", "Heritage", "Interactive 3D"],
+    image: "/images/projects/nakhal-fort/nakhal-fort-towers-courtyard.jpg",
+    imageAlt: "Digital reconstruction of Nakhal Fort with its towers and courtyard",
     href: "/work/nakhal-fort",
     capabilities: [
       { label: "VR Experience", icon: VrHeadsetIcon },

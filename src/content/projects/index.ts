@@ -63,8 +63,8 @@ export const workProjects: Project[] = [
       role: "Heritage Digitization / 3D Production / VR Experience Development",
       tags: ["VR", "Heritage", "Interactive 3D"],
       filterCategory: "Immersive XR",
-      image: "",
-      imageAlt: "",
+      image: "/images/projects/nakhal-fort/nakhal-fort-towers-courtyard.jpg",
+      imageAlt: "Digital reconstruction of Nakhal Fort with its towers and courtyard",
       href: "/work/nakhal-fort",
     },
     {

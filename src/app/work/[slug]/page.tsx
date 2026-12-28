@@ -73,9 +73,24 @@ const metadataBySlug: Record<string, { title: string; description: string }> = {
 };
 
 const socialImageBySlug: Record<string, SocialImage> = {
+  "nakhal-fort": socialImages.nakhalFort,
   "simulxr-owt": socialImages.oilyWaterTreatment,
   "taf35-robot-simulation": socialImages.taf35,
   "remal-park": socialImages.remalPark,
+};
+
+const nakhalFilmNode = {
+  "@type": "VideoObject",
+  "@id": `${SITE_URL}/work/nakhal-fort/#film`,
+  name: "Nakhal Fort Virtual Tour film",
+  description:
+    "A one-minute film of the Nakhal Fort digital reconstruction, an immersive heritage experience developed for Meta Quest 3.",
+  thumbnailUrl: `${SITE_URL}${socialImages.nakhalFort.url}`,
+  contentUrl: `${SITE_URL}/videos/nakhal-fort/nakhal-fort-film-1080p.mp4`,
+  uploadDate: "2026-12-28T00:00:00+02:00",
+  duration: "PT1M9S",
+  inLanguage: ["ar", "en"],
+  publisher: { "@id": ORGANIZATION_ID },
 };
 
 function caseStudySeo(slug: string, project: CaseStudy) {
@@ -230,6 +245,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
       { name: "Work", path: "/work/" },
       { name: project.title, path },
     ]),
+    ...(slug === "nakhal-fort" ? [nakhalFilmNode] : []),
   ];
 
   return (
