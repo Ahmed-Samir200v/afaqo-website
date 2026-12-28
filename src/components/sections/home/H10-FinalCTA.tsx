@@ -47,7 +47,7 @@ export function H10FinalCTA() {
               src="/images/projects/taf35-robot/taf35-view-01.webp"
               alt="TAF35 robot model from the interactive training simulation"
               fill
-              sizes="(max-width: 767px) 92vw, 48vw"
+              sizes="(max-width: 767px) 120vw, 1040px"
               className={styles.exhibitImage}
             />
 

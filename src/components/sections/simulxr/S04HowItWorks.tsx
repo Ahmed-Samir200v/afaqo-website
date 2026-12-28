@@ -177,7 +177,7 @@ export function S04HowItWorks() {
                 src={stepImages[activeStepIndex].src}
                 alt={stepImages[activeStepIndex].caption}
                 fill
-                sizes="(max-width: 900px) 100vw, 680px"
+                sizes="(max-width: 1180px) 150vw, 1040px"
                 className={styles.workflowVisualImg}
               />
               <div className={styles.workflowVisualScrim} />

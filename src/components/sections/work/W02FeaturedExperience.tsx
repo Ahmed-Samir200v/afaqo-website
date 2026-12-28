@@ -345,7 +345,7 @@ export function W02FeaturedExperience() {
                 alt={currentProject.imageAlt}
                 fill
                 priority={currentIndex === 0}
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 58vw, 780px"
+                sizes="(max-width: 1200px) 135vw, 1000px"
                 className={styles.featuredMainImage}
               /> : <div className={styles.featuredMainImage} aria-hidden="true" style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", padding: "2rem", background: "linear-gradient(135deg, #050d24, #0b2d59)", color: "#00d1ff", fontSize: "clamp(1.25rem, 3vw, 2.5rem)", letterSpacing: "0.08em", textAlign: "center" }}>{currentProject.title}</div>}
               <div className={styles.featuredImageScrim} />

@@ -130,7 +130,7 @@ export function S08ScaleExperience() {
                 src={activeTier.image}
                 alt={`${activeTier.title} scale tier — ${activeTier.subtitle}`}
                 fill
-                sizes="(max-width: 900px) 100vw, 680px"
+                sizes="(max-width: 1180px) 130vw, 900px"
                 className={styles.scaleVisualImg}
               />
               <div className={styles.scaleVisualOverlay} />

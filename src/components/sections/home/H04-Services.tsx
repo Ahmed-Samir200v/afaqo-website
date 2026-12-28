@@ -113,7 +113,7 @@ export function H04Services() {
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))",
               gap: "clamp(1.25rem, 3vw, 3rem)",
               marginTop: "clamp(1.25rem, 2vh, 1.75rem)",
             }}
@@ -435,7 +435,7 @@ export function H04Services() {
                     src={service.image}
                     alt={`${service.title} preview`}
                     fill
-                    sizes="(min-width: 1024px) 45vw, 600px"
+                    sizes="(min-width: 1024px) 1000px, 600px"
                     style={{
                       objectFit: "cover",
                     }}

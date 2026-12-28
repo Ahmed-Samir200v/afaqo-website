@@ -1324,3 +1324,183 @@ button {
 }
 
 
+
+/* ==========================================================================
+   RESPONSIVE COMPOSITION
+   ========================================================================== */
+
+/* A filled image crops, it never stretches. Zero specificity: any object-fit set by a component wins. */
+:where(img[data-fill]) {
+  object-fit: cover;
+}
+
+/* Header glass layers. Absolute, so the logo is the first item of the header row. */
+.nav-glass,
+.nav-glass__spot,
+.nav-glass__sheen {
+  position: absolute;
+  inset: 0;
+}
+.nav-glass {
+  z-index: 0;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.nav-glass__spot,
+.nav-glass__sheen {
+  pointer-events: none;
+}
+.nav-glass__spot {
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+.nav-glass:hover .nav-glass__spot {
+  opacity: 1;
+}
+
+/* Home hero */
+.home-hero {
+  --hero-headline-size: clamp(2.45rem, 4.2vw, 3.85rem);
+}
+.home-hero__image {
+  object-position: center;
+}
+
+/* Portrait phones and tablets: copy first, then the artwork on its own stage below it. */
+@media (max-width: 1199px) and (orientation: portrait) {
+  .home-hero {
+    --hero-headline-size: clamp(2.35rem, 7.4vw, 4.25rem);
+    padding-top: clamp(6.5rem, 14vw, 9rem) !important;
+  }
+  .home-hero__content {
+    flex: 0 0 auto !important;
+    padding-bottom: 0 !important;
+  }
+  .home-hero__media {
+    position: relative !important;
+    inset: auto !important;
+    order: 1;
+    flex: 1 1 auto;
+    min-height: clamp(240px, 33svh, 620px);
+    margin-top: clamp(0.5rem, 2vw, 1.5rem);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 20%, #000 82%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 20%, #000 82%, transparent 100%);
+  }
+  .home-hero__image {
+    object-position: 84% 50%;
+  }
+  .home-hero__scrim {
+    display: none;
+  }
+  .home-hero__meta {
+    order: 2;
+    flex-wrap: nowrap !important;
+  }
+  .home-hero__meta .type-metadata {
+    letter-spacing: 0.1em !important;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 1023px) and (orientation: landscape) {
+  .home-hero__content p {
+    max-width: 44vw;
+  }
+}
+@media (max-width: 479px) {
+  .home-hero__meta .type-metadata {
+    font-size: 0.6875rem !important;
+    letter-spacing: 0.03em !important;
+  }
+}
+
+/* Home "complex idea" call to action */
+.mid-cta {
+  --mid-cta-headline-size: clamp(38px, 4.8vw, 76px);
+}
+@media (max-width: 1023px) {
+  .mid-cta {
+    --mid-cta-headline-size: clamp(2rem, 6.6vw, 3.5rem);
+    height: auto !important;
+    min-height: 0 !important;
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+  .mid-cta__content {
+    padding-block: clamp(4rem, 10vw, 6rem) 0.5rem;
+  }
+  .mid-cta__content > div {
+    max-width: 620px !important;
+  }
+  /* The crops follow the panel edges of the artwork, so no label is cut. */
+  .mid-cta__media {
+    position: relative !important;
+    inset: auto !important;
+    order: 1;
+    width: 100%;
+    aspect-ratio: 2.05;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 24%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 24%);
+  }
+  .mid-cta .cta-bg-image {
+    object-position: 100% 100% !important;
+  }
+  .mid-cta__scrim {
+    display: none;
+  }
+}
+@media (max-width: 599px) {
+  .mid-cta__media {
+    aspect-ratio: 1.3;
+  }
+  .mid-cta .cta-bg-image {
+    object-position: 72% 100% !important;
+  }
+}
+
+/* Technology pillars: use the full tablet width */
+@media (min-width: 700px) and (max-width: 1023px) {
+  .technology-rail-items {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
+}
+
+/* SIMULXR detail viewport stays inside the frame until the desktop composition starts */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .sx-editorial-col {
+    max-width: 640px;
+  }
+  .sx-detail-crop {
+    left: 16px;
+    bottom: 78px;
+  }
+}
+@media (max-width: 639px) {
+  .sx-meta-item--dim {
+    display: none;
+  }
+}
+
+/* Selected work intro: right aligned beside the headline, flush left once stacked */
+.work-intro-aside {
+  justify-self: start;
+}
+@media (min-width: 720px) {
+  .work-intro-aside {
+    justify-self: end;
+  }
+}
+
+@media (max-width: 379px) {
+  .home-hero__meta > span + span {
+    display: none !important;
+  }
+}
+
+/* The scroll headline only plays on desktop. Removed before scripts load, so the hero height never changes. */
+@media (max-width: 1023px) {
+  .home-hero__scrolled[aria-hidden="true"] {
+    display: none;
+  }
+}

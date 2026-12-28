@@ -55,8 +55,8 @@ export function MidPageCTA() {
           lightSweepRef.current,
           { xPercent: -120, opacity: 0 },
           {
-            xPercent: 220,
-            opacity: 1,
+            xPercent: 300,
+            keyframes: { opacity: [0, 1, 1, 0] },
             duration: 1.6,
             ease: "power2.inOut",
           },
@@ -133,6 +133,7 @@ export function MidPageCTA() {
     <section
       ref={sectionRef}
       id="cta"
+      className="mid-cta"
       aria-label="Let's Collaborate — Have a Project in Mind?"
       style={{
         position: "relative",
@@ -149,6 +150,7 @@ export function MidPageCTA() {
       {/* Background Cinematic Image Layer */}
       <div
         ref={imageContainerRef}
+        className="mid-cta__media"
         style={{
           position: "absolute",
           inset: "-20px",
@@ -161,7 +163,7 @@ export function MidPageCTA() {
           src="/images/cta/afaqo-complex-idea.jpg"
           alt="A person facing a curved display of industrial, cultural, architectural and training experiences"
           fill
-          sizes="100vw"
+          sizes="(max-width: 599px) 150vw, (max-width: 1023px) 143vw, max(100vw, 2050px)"
           className="cta-bg-image"
           style={{
             objectFit: "cover",
@@ -173,6 +175,7 @@ export function MidPageCTA() {
         {/* Layered Deep Navy Gradients over LEFT only for perfect text readability */}
         <div
           aria-hidden="true"
+          className="mid-cta__scrim"
           style={{
             position: "absolute",
             inset: 0,
@@ -212,7 +215,7 @@ export function MidPageCTA() {
 
       {/* Copy & Action Content Container */}
       <div
-        className="page-container"
+        className="page-container mid-cta__content"
         style={{
           position: "relative",
           zIndex: 2,
@@ -248,7 +251,7 @@ export function MidPageCTA() {
             className="cta-anim-item"
             style={{
               fontFamily: "var(--font-manrope)",
-              fontSize: "clamp(38px, 4.8vw, 76px)",
+              fontSize: "var(--mid-cta-headline-size)",
               fontWeight: 300,
               lineHeight: 1.08,
               letterSpacing: "-0.035em",
@@ -334,18 +337,6 @@ export function MidPageCTA() {
           </div>
         </div>
       </div>
-
-      {/* Scoped Responsive Styles */}
-      <style>{`
-        @media (max-width: 767px) {
-          #cta {
-            height: clamp(580px, 86vh, 680px) !important;
-          }
-          .cta-bg-image {
-            object-position: 32% center !important;
-          }
-        }
-      `}</style>
     </section>
   );
 }

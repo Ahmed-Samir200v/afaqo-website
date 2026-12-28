@@ -113,7 +113,7 @@ export function S03Solution() {
                       src={SIMULXR_ASSETS.sourcePid}
                       alt="Source engineering CAD and P&ID references"
                       fill
-                      sizes="(max-width: 768px) 100vw, 280px"
+                      sizes="(max-width: 640px) 120vw, (max-width: 1180px) 65vw, 420px"
                       className={styles.stageThumbImg}
                     />
                   )}
@@ -122,7 +122,7 @@ export function S03Solution() {
                       src={SIMULXR_ASSETS.experienceSpatial}
                       alt="Reconstructed 3D facility mesh and structural topology"
                       fill
-                      sizes="(max-width: 768px) 100vw, 280px"
+                      sizes="(max-width: 640px) 120vw, (max-width: 1180px) 65vw, 420px"
                       className={styles.stageThumbImg}
                     />
                   )}
@@ -131,7 +131,7 @@ export function S03Solution() {
                       src={SIMULXR_ASSETS.owtTrainingPoster}
                       alt="Interactive training scenario with operational procedures"
                       fill
-                      sizes="(max-width: 768px) 100vw, 280px"
+                      sizes="(max-width: 640px) 120vw, (max-width: 1180px) 65vw, 420px"
                       className={styles.stageThumbImg}
                     />
                   )}
@@ -140,7 +140,7 @@ export function S03Solution() {
                       src={SIMULXR_ASSETS.facilityWide}
                       alt="Fully prepared workforce mastering plant operations"
                       fill
-                      sizes="(max-width: 768px) 100vw, 280px"
+                      sizes="(max-width: 640px) 120vw, (max-width: 1180px) 65vw, 420px"
                       className={styles.stageThumbImg}
                     />
                   )}

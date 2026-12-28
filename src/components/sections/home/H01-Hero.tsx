@@ -243,6 +243,7 @@ export function H01Hero() {
   return (
     <section
       ref={containerRef}
+      className="home-hero"
       style={{
         backgroundColor: "var(--color-canvas-dark)",
         color: "var(--color-text-on-dark)",
@@ -261,6 +262,7 @@ export function H01Hero() {
           ==================================================================== */}
       <div
         ref={bgScrollRef}
+        className="home-hero__media"
         aria-hidden="true"
         style={{
           position: "absolute",
@@ -277,8 +279,9 @@ export function H01Hero() {
           alt="An engineer at a control console viewing an industrial facility that turns into a digital 3D model"
           fill
           priority
-          sizes="100vw"
-          className="object-cover object-center"
+          // Cover crop: the rendered width follows the frame height, not only the viewport width.
+          sizes="(max-width: 1199px) and (orientation: portrait) max(100vw, 55vh), max(100vw, 178vh)"
+          className="home-hero__image"
           style={{
             filter: "brightness(0.98) contrast(1.05)",
           }}
@@ -291,6 +294,7 @@ export function H01Hero() {
       {/* 1. Left Dominant Gradient (Headline Readability Protection) */}
       <div
         aria-hidden="true"
+        className="home-hero__scrim"
         style={{
           position: "absolute",
           inset: 0,
@@ -304,6 +308,7 @@ export function H01Hero() {
       {/* 2. Bottom Transition Gradient (Smooth transition into H02) */}
       <div
         aria-hidden="true"
+        className="home-hero__scrim"
         style={{
           position: "absolute",
           inset: 0,
@@ -354,7 +359,7 @@ export function H01Hero() {
           ==================================================================== */}
       <div
         ref={contentWrapperRef}
-        className="page-container"
+        className="page-container home-hero__content"
         style={{
           position: "relative",
           zIndex: 5,
@@ -388,7 +393,7 @@ export function H01Hero() {
               style={{
                 gridArea: "1 / 1",
                 fontFamily: "var(--font-manrope)",
-                fontSize: "clamp(2.45rem, 4.2vw, 3.85rem)",
+                fontSize: "var(--hero-headline-size)",
                 lineHeight: 1.04,
                 letterSpacing: "-0.035em",
                 color: "var(--color-brand-white)",
@@ -425,13 +430,14 @@ export function H01Hero() {
 
             {/* SCROLLED 3-LINE HEADLINE (Issue 02 Typography & Hierarchy) */}
             <div
+              className="home-hero__scrolled"
               role={shouldReduceMotion ? "heading" : undefined}
               aria-level={shouldReduceMotion ? 1 : undefined}
               aria-hidden={shouldReduceMotion ? undefined : "true"}
               style={{
                 gridArea: "1 / 1",
                 fontFamily: "var(--font-manrope)",
-                fontSize: "clamp(2.45rem, 4.2vw, 3.85rem)",
+                fontSize: "var(--hero-headline-size)",
                 lineHeight: 1.04,
                 letterSpacing: "-0.035em",
                 color: "var(--color-brand-white)",
@@ -552,7 +558,7 @@ export function H01Hero() {
           ==================================================================== */}
       <div
         ref={metadataRef}
-        className="page-container"
+        className="page-container home-hero__meta"
         style={{
           position: "relative",
           zIndex: 5,
