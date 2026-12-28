@@ -143,7 +143,7 @@ export const caseStudies: Record<string, CaseStudy> = {
       { stage: "04", title: "Scenario Development", description: "Gas leakage and hazardous-atmosphere training scenarios." }
     ],
     outcomes: { summary: "Engineering information transformed into an environment teams can enter, explore, and train within — before stepping into the real facility.", deliverablesList: ["Digital reconstruction of the OWT facility", "Interactive real-time industrial environment", "VR training and facility familiarization", "Equipment and spatial exploration", "Gas leakage scenario", "Hazardous-atmosphere training scenario", "Hisense system integration", "Bilingual experience", "Tested and delivered initial version", "Additional training scenarios, in development"] },
-    image: "", imageAlt: "",
+    image: "/images/projects/SIMULXR OWT/01-owt-hero-facility.png", imageAlt: "Oily Water Treatment facility hero visualization",
     mediaPlan: {
       hero: approvedImage("owt-facility-hero", "/images/projects/SIMULXR OWT/01-owt-hero-facility.png", "Oily Water Treatment facility hero visualization", "Interactive digital facility overview", "21/9", true),
       overview: [approvedImage("owt-facility-overview", "/images/projects/SIMULXR OWT/05-owt-facility-overview.png", "Oily Water Treatment facility overview", "Facility overview from the reconstructed digital environment"), approvedImage("owt-site-masterplan", "/images/projects/SIMULXR OWT/04-owt-site-masterplan-top-view.png", "Top view of the Oily Water Treatment site masterplan", "Site layout and spatial organization")],

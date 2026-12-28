@@ -41,6 +41,7 @@ const ResponsiveImage = forwardRef<HTMLImageElement, ResponsiveImageProps>(funct
   const image = (
     <img
       {...props}
+      data-fill={fill ? "" : undefined}
       ref={ref}
       src={src}
       alt={alt}

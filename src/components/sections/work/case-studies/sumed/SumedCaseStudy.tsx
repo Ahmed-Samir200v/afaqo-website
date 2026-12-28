@@ -48,7 +48,7 @@ function Lightbox({ items, active, onChange, onClose }: { items: readonly { src:
 function Hero({ openVideo }: { openVideo: (video: CaseStudyVideo) => void }) {
   return <section className={styles.hero} aria-labelledby="sumed-title">
     <div className={styles.heroImage} data-hero-media>
-      <ResponsiveImage src={sumedMedia.hero} alt="Aerial visualization of the SUMED LPG handling facility near the coast at Ain Sukhna" fill priority sizes="(max-width: 767px) 100vw, 62vw" />
+      <ResponsiveImage src={sumedMedia.hero} alt="Aerial visualization of the SUMED LPG handling facility near the coast at Ain Sukhna" fill priority sizes="(max-width: 1100px) 130vw, max(62vw, 1750px)" />
       <div className={`${styles.annotation} ${styles.annotationBerth}`}><b>PRODUCT BERTH-1</b><span>LPG LOADING ARMS</span></div>
       <div className={`${styles.annotation} ${styles.annotationTanks}`}><b>2 × 500 m³</b><span>BUFFER BULLET TANKS</span></div>
       <div className={`${styles.annotation} ${styles.annotationStation}`}><b>LPG PUMPING STATION</b><span>TO NATIONAL GRID</span></div>
@@ -112,7 +112,7 @@ function Reconstruction({ openImage }: { openImage: (src: string, alt: string) =
       <Eyebrow index="03">3D ASSET RECONSTRUCTION</Eyebrow>
       <div className={styles.reconstructionHead}><SectionTitle accent="interactive systems.">Engineering assets become</SectionTitle><p>Pumps, valves, tanks and supporting equipment were organized as structured assets so their construction and relationship to the complete facility can be inspected and understood.</p></div>
       <div className={styles.reconstructionGrid}>
-        <button className={styles.explodedVisual} onClick={() => openImage(sumedMedia.exploded, "Exploded mechanical pump-skid assembly")} aria-label="Expand exploded mechanical assembly"><ResponsiveImage src={sumedMedia.exploded} alt="Exploded view of a pump-skid mechanical assembly" fill sizes="(max-width: 900px) 100vw, 68vw" /><span><SumedIcon name="expand"/> EXPLODED ASSEMBLY</span></button>
+        <button className={styles.explodedVisual} onClick={() => openImage(sumedMedia.exploded, "Exploded mechanical pump-skid assembly")} aria-label="Expand exploded mechanical assembly"><ResponsiveImage src={sumedMedia.exploded} alt="Exploded view of a pump-skid mechanical assembly" fill sizes="(max-width: 900px) 160vw, 1500px" /><span><SumedIcon name="expand"/> EXPLODED ASSEMBLY</span></button>
         <div className={styles.reconstructionSteps}>
           {[["cube","01","Equipment Modeling","Industrial equipment is reconstructed as organized 3D assets."],["layers","02","Mechanical Assembly","Components retain their hierarchy within the complete asset."],["settings","03","Interactive Inspection","Individual parts can be explored without losing system context."]].map(([icon,n,title,copy]) => <article key={n} data-reveal-item><ProjectIcon name={icon as SumedIconName}/><span>{n}</span><h3>{title}</h3><p>{copy}</p></article>)}
         </div>

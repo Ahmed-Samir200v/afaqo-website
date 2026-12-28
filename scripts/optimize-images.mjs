@@ -22,8 +22,12 @@ const typeFor = (relative) => {
   return "B — Large Editorial / Project Images";
 };
 const sizesFor = (width, category) => {
-  const candidates = category.startsWith("A") || category.startsWith("B") ? [640, 960, 1280, 1440, 1920] : [320, 480, 640, 960];
-  return candidates.filter((size) => size <= width);
+  const large = category.startsWith("A") || category.startsWith("B");
+  const candidates = (large ? [640, 960, 1280, 1440, 1920] : [320, 480, 640, 960]).filter((size) => size <= width);
+  // Cover crops on high-density phones and tablets need the full source resolution, not the last fixed step.
+  const native = Math.min(width, large ? 2560 : 1440);
+  if (candidates.length && native > candidates.at(-1) * 1.1) candidates.push(native);
+  return candidates;
 };
 const outputName = (relative, width, format) => {
   const parsed = path.parse(relative.replace(/^public[\\/]+images[\\/]+/, ""));

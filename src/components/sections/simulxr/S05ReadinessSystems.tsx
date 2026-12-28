@@ -140,7 +140,7 @@ export function S05ReadinessSystems() {
                 src={activeSystem.image}
                 alt={activeSystem.alt}
                 fill
-                sizes="(max-width: 900px) 100vw, 640px"
+                sizes="(max-width: 1180px) 160vw, 1040px"
                 className={styles.panelImage}
               />
               <div className={styles.panelImageGradient} aria-hidden="true" />
@@ -168,7 +168,7 @@ export function S05ReadinessSystems() {
                   src={system.image}
                   alt={system.alt}
                   fill
-                  sizes="(max-width: 768px) 100vw, 400px"
+                  sizes="(max-width: 640px) 140vw, 75vw"
                   className={styles.mobileCardImg}
                 />
               </div>

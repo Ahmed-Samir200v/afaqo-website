@@ -432,7 +432,7 @@ export function H02SelectedWork() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 320px), 1fr))",
             gap: "clamp(1.5rem, 3.5vw, 3.5rem)",
             alignItems: "end",
             marginBottom: "clamp(2rem, 3.5vw, 3.25rem)",
@@ -473,12 +473,12 @@ export function H02SelectedWork() {
 
           {/* Right Column: Narrative Body + Editorial Link */}
           <div
+            className="work-intro-aside"
             style={{
               display: "flex",
               flexDirection: "column",
               gap: "1.25rem",
               maxWidth: "52ch",
-              justifySelf: "end",
             }}
           >
             <p
@@ -723,7 +723,7 @@ export function H02SelectedWork() {
                     alt={project.imageAlt}
                     fill
                     sizes="(min-width: 1920px) 1480px, (min-width: 1024px) 88vw, 100vw"
-                    className="object-cover"
+                    
                     style={{
                       objectPosition:
                         PROJECT_OBJECT_POSITIONS[project.number] || "center center",
@@ -954,7 +954,7 @@ export function H02SelectedWork() {
                   alt={project.imageAlt}
                   fill
                   sizes="(max-width: 1023px) 100vw, 800px"
-                  className="object-cover"
+                  
                   style={{
                     objectPosition:
                       PROJECT_OBJECT_POSITIONS[project.number] || "center center",

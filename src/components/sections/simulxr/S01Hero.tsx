@@ -128,7 +128,7 @@ export function S01Hero() {
                 alt="SIMULXR industrial simulation — real facility reconstructed into an interactive training environment"
                 fill
                 priority
-                sizes="(max-width: 900px) 100vw, (max-width: 1360px) 52vw, 680px"
+                sizes="(max-width: 1180px) 115vw, 850px"
                 className={styles.heroImage}
               />
               <div className={styles.heroImageGradient} aria-hidden="true" />

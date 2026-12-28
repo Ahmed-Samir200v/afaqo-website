@@ -1167,3 +1167,87 @@
 }
 .serviceDetailLink:hover { text-decoration: underline; text-underline-offset: 4px; }
 .serviceDetailLink:focus-visible { outline: 2px solid var(--color-focus-ring); outline-offset: 4px; }
+
+/* Tablet: media and orphan cards share the content edges */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .serviceMediaColumn {
+    max-width: none;
+    width: 100%;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .stageCard:nth-child(5) {
+    max-width: none;
+  }
+
+  .projectCard:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .heroTextWrapper {
+    max-width: 380px;
+  }
+}
+
+/* Phone: capabilities read as compact rows */
+@media (max-width: 640px) {
+  .serviceCardsGrid {
+    gap: 10px;
+  }
+
+  .capabilityCard {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 34px;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .cardTopRow,
+  .cardContent {
+    margin: 0;
+  }
+
+  .cardNumber {
+    display: none;
+  }
+
+  .cardIconBox {
+    width: 44px;
+    height: 44px;
+  }
+
+  .cardTitle {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .cardDescription {
+    font-size: 14px;
+    line-height: 21px;
+    margin-top: 4px;
+  }
+
+  .cardArrowCircle {
+    width: 34px;
+    height: 34px;
+  }
+
+  .stageCard {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .cardBottomRow {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .stageCard:nth-child(5) {
+    min-height: 0;
+  }
+}
