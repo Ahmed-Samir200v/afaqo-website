@@ -45,10 +45,8 @@ interface MediaFrameProps {
  */
 function CaseStudyVideoPlayer({
   asset,
-  priority = false,
 }: {
   asset: CaseStudyMediaAsset;
-  priority?: boolean;
 }) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -56,6 +54,8 @@ function CaseStudyVideoPlayer({
   const manuallyPausedRef = useRef(false);
 
   const title = asset.alt || asset.caption || "Case study video";
+  // Once a click-to-play film has started, the browser controls take over the frame.
+  const nativeControlsActive = hasStarted && !asset.autoplay && (asset.controls ?? true);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -112,6 +112,8 @@ function CaseStudyVideoPlayer({
 
     if (video.paused) {
       manuallyPausedRef.current = false;
+      // The play buttons unmount when the browser controls take over, so keep keyboard focus on the player.
+      if (!asset.autoplay) video.focus({ preventScroll: true });
       video
         .play()
         .then(() => {
@@ -124,7 +126,7 @@ function CaseStudyVideoPlayer({
       video.pause();
       setIsPlaying(false);
     }
-  }, []);
+  }, [asset.autoplay]);
 
   return (
     <div className={styles.videoPlayerContainer}>
@@ -136,7 +138,8 @@ function CaseStudyVideoPlayer({
         loop={Boolean(asset.autoplay)}
         controls={hasStarted && (asset.controls ?? true)}
         playsInline
-        preload={priority || asset.autoplay ? "metadata" : "none"}
+        tabIndex={nativeControlsActive ? 0 : -1}
+        preload={asset.autoplay ? "metadata" : "none"}
         aria-label={title}
         onPlay={() => {
           setIsPlaying(true);
@@ -145,15 +148,18 @@ function CaseStudyVideoPlayer({
         onPause={() => setIsPlaying(false)}
         onEnded={() => setIsPlaying(false)}
       >
+        {asset.mobileSrc && (
+          <source src={asset.mobileSrc} type="video/mp4" media="(max-width: 767px)" />
+        )}
         <source src={asset.src} type="video/mp4" />
         Your browser does not support embedded video.{" "}
         <a href={asset.src}>Open the video file</a>.
       </video>
 
-      <div className={styles.videoControlOverlay}>
+      {!nativeControlsActive && <div className={styles.videoControlOverlay}>
         <span className={styles.youtubeBadge} aria-hidden="true">
           <CaseStudyIcon kind="play" size={12} />
-          <span>{isPlaying ? "PLAYING PREVIEW" : "VIDEO SHOWCASE"}</span>
+          <span>{isPlaying ? "PLAYING PREVIEW" : asset.tag ?? "VIDEO SHOWCASE"}</span>
         </span>
 
         {!isPlaying && (
@@ -178,7 +184,7 @@ function CaseStudyVideoPlayer({
           <CaseStudyIcon kind={isPlaying ? "pause" : "play"} size={14} />
           <span>{isPlaying ? "Pause" : "Play Video"}</span>
         </button>
-      </div>
+      </div>}
     </div>
   );
 }
@@ -249,7 +255,7 @@ export function CaseStudyMediaFrame({
             title={asset.alt || asset.caption || "Case study video"}
           />
         ) : asset.type === "video" ? (
-          <CaseStudyVideoPlayer asset={asset} priority={asset.priority} />
+          <CaseStudyVideoPlayer asset={asset} />
         ) : isExpandableImage ? (
           <button
             ref={triggerRef}
@@ -364,7 +370,9 @@ export function HeroCaseStudyMedia({
     <div data-cs-hero-media>
       <CaseStudyMediaFrame
         asset={resolvedMedia}
-        className={styles.heroArchitectureMedia}
+        className={`${styles.heroArchitectureMedia} ${
+          resolvedMedia.type === "video" ? styles.heroFilmMedia : ""
+        }`}
         sizes="(max-width: 1439px) 95vw, (max-width: 1799px) 1340px, (max-width: 2299px) 1500px, 1800px"
       />
     </div>
@@ -386,7 +394,9 @@ export function OverviewCaseStudyMedia({ media: slots }: { media: CaseStudyMedia
               <span className={styles.mediaCardTag}>
                 <CaseStudyIcon kind={iconKind} size={14} />
                 <span>
-                  {item.id.includes("masterplan")
+                  {item.tag
+                    ? item.tag
+                    : item.id.includes("masterplan")
                     ? "SPATIAL MASTERPLAN"
                     : idx === 0
                       ? "DIGITAL FACILITY ENVIRONMENT"
@@ -525,6 +535,7 @@ export function CinematicCaseStudyMedia({ media }: { media: CaseStudyMediaAsset 
 }
 
 function resolveInteractionTagLabel(item: CaseStudyMediaAsset): string {
+  if (item.tag) return item.tag;
   const id = item.id.toLowerCase();
   if (id.includes("valve")) return "EQUIPMENT INTERACTION";
   if (id.includes("interactive-ui")) return "INTERACTIVE VR INTERFACE";

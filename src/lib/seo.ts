@@ -22,6 +22,7 @@ export const socialImages = {
   simulationTraining: { url: "/images/social/simulation-training.jpg", width: 1200, height: 675, alt: "Industrial facility in an interactive training environment" },
   oilyWaterTreatment: { url: "/images/social/oily-water-treatment.jpg", width: 1200, height: 675, alt: "Oily Water Treatment facility visualization" },
   taf35: { url: "/images/social/taf35.jpg", width: 1200, height: 675, alt: "TAF35 technical equipment training simulation" },
+  nakhalFort: { url: "/images/social/nakhal-fort.jpg", width: 1200, height: 675, alt: "Digital reconstruction of Nakhal Fort in Oman" },
   remalPark: { url: "/images/social/remal-park.jpg", width: 1200, height: 896, alt: "Remal Park architectural visualization" },
 } satisfies Record<string, SocialImage>;
 

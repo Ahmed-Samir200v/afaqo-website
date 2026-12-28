@@ -4,9 +4,13 @@ export interface CaseStudyMediaAsset {
   id: string;
   type: "image" | "video" | "youtube";
   src?: string;
+  /** Lighter encode served to viewports up to 767px. */
+  mobileSrc?: string;
   poster?: string;
   alt?: string;
   caption?: string;
+  /** Short label for the media card bar. Falls back to the template default. */
+  tag?: string;
   aspectRatio?: "16/9" | "21/9" | "4/3";
   priority?: boolean;
   autoplay?: boolean;
@@ -84,13 +88,6 @@ export interface CaseStudy {
 const awaitingImage = (id: string, aspectRatio: CaseStudyMediaAsset["aspectRatio"] = "16/9"): CaseStudyMediaAsset => ({
   id,
   type: "image",
-  aspectRatio,
-  status: "awaiting-approved-media",
-});
-
-const awaitingVideo = (id: string, aspectRatio: CaseStudyMediaAsset["aspectRatio"] = "16/9"): CaseStudyMediaAsset => ({
-  id,
-  type: "video",
   aspectRatio,
   status: "awaiting-approved-media",
 });
@@ -269,7 +266,7 @@ export const caseStudies: Record<string, CaseStudy> = {
     gallery: [],
     buildProcess: [],
     outcomes: { summary: "A physical landmark transformed into an explorable digital experience — extending cultural discovery through immersive technology.", deliverablesList: ["Full real-time 3D environment", "Immersive VR exploration experience", "Historical information experience layer", "Meta Quest 3 application", "Testing and quality assurance", "Final deployment, handover, and three-month post-delivery support"] },
-    image: "", imageAlt: "",
+    image: "/images/projects/nakhal-fort/nakhal-fort-towers-courtyard.jpg", imageAlt: "Digital reconstruction of Nakhal Fort with its round towers, courtyard and mountain backdrop",
     sectionLabels: {
       overviewSubtitle: "Scope, historical setting, and spatial context of the virtual experience.",
       overviewTag: "HERITAGE CONTEXT",
@@ -281,15 +278,38 @@ export const caseStudies: Record<string, CaseStudy> = {
       gallerySubtitle: "Selected views of the reconstructed fort and its spaces.",
     },
     mediaPlan: {
-      hero: awaitingImage("nakhal-fort-hero", "21/9"),
-      overview: [awaitingImage("nakhal-digital-reconstruction"), awaitingImage("nakhal-architectural-detail")],
-      process: [
-        { id: "nakhal-environment", title: "Digital reconstruction", copy: "The fort and its architectural context recreated as a real-time environment.", align: "media-left", media: awaitingImage("nakhal-environment-production") },
-        { id: "nakhal-vr-exploration", title: "VR exploration", copy: "Human-scale movement and spatial discovery prepared for Meta Quest 3.", align: "media-right", media: awaitingImage("nakhal-user-exploration") },
+      hero: {
+        id: "nakhal-fort-film",
+        type: "video",
+        src: "/videos/nakhal-fort/nakhal-fort-film-1080p.mp4",
+        mobileSrc: "/videos/nakhal-fort/nakhal-fort-film-720p.mp4",
+        poster: "/videos/nakhal-fort/nakhal-fort-film-poster.webp",
+        alt: "Nakhal Fort virtual tour film",
+        caption: "Project film, 1 min 9 s, with sound. Arabic and English titles.",
+        tag: "PROJECT FILM",
+        aspectRatio: "16/9",
+        autoplay: false,
+        controls: true,
+        status: "approved",
+      },
+      overview: [
+        { id: "nakhal-digital-reconstruction", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-palm-valley.jpg", alt: "Nakhal Fort reconstruction on its rock outcrop, framed by palms and mountains", caption: "The fort in its valley setting", aspectRatio: "16/9", tag: "DIGITAL RECONSTRUCTION", status: "approved" },
+        { id: "nakhal-fort-masterplan", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-masterplan-top-view.jpg", alt: "Top view of the reconstructed fort showing walls, courtyards, towers and inner buildings", caption: "Walls, courtyards and towers from above", aspectRatio: "16/9", tag: "FORT LAYOUT", status: "approved" },
       ],
-      cinematic: awaitingVideo("nakhal-walkthrough-video", "21/9"),
-      experience: { title: "Historical discovery in VR", copy: "Free exploration is paired with an accessible historical-information layer throughout the journey.", primary: awaitingImage("nakhal-historical-interaction"), secondary: [awaitingImage("nakhal-vr-user"), awaitingImage("nakhal-architectural-detail-secondary")] },
-      gallery: [awaitingImage("nakhal-gallery-fort"), awaitingImage("nakhal-gallery-interior"), awaitingImage("nakhal-gallery-vr")],
+      process: [
+        { id: "nakhal-environment", title: "Digital reconstruction", copy: "The fort and its architectural context recreated as a real-time environment.", align: "media-left", media: { id: "nakhal-environment-production", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-round-tower.jpg", alt: "Round tower and walls of the reconstructed fort with the flag of Oman", caption: "Tower and wall surfaces in the real-time environment", aspectRatio: "16/9", status: "approved" } },
+        { id: "nakhal-vr-exploration", title: "VR exploration", copy: "Human-scale movement and spatial discovery prepared for Meta Quest 3.", align: "media-right", media: { id: "nakhal-user-exploration", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-inner-passage.jpg", alt: "Human-scale view along the inner passage between fort buildings", caption: "Inner passage at visitor eye level", aspectRatio: "16/9", status: "approved" } },
+      ],
+      cinematic: { id: "nakhal-aerial-wide-view", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-aerial-wide.jpg", alt: "Wide aerial view of the complete Nakhal Fort reconstruction", caption: "The complete fort environment", aspectRatio: "21/9", status: "approved" },
+      experience: { title: "Historical discovery in VR", copy: "Free exploration is paired with an accessible historical-information layer throughout the journey.", primary: { id: "nakhal-courtyard-exploration", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-courtyard-cannon.jpg", alt: "Fort courtyard with a cannon inside a low round battlement", caption: "Courtyard with cannon emplacement", aspectRatio: "16/9", status: "approved" }, secondary: [
+        { id: "nakhal-tower-flag", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-tower-flag.jpg", alt: "Sunlit fort tower with the flag of Oman above the walls", caption: "Tower and flag at low sun", aspectRatio: "16/9", tag: "TOWERS & WALLS", status: "approved" },
+        { id: "nakhal-rock-base", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-rock-base.jpg", alt: "Fort walls rising from the rock outcrop", caption: "Walls built on the natural rock", aspectRatio: "16/9", tag: "ROCK FOUNDATION", status: "approved" },
+      ] },
+      gallery: [
+        { id: "nakhal-gallery-aerial", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-aerial-courtyard.jpg", alt: "Aerial view into the fort courtyard and towers", caption: "Aerial view into the courtyard", aspectRatio: "16/9", status: "approved" },
+        { id: "nakhal-gallery-towers", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-towers-courtyard.jpg", alt: "Round towers and courtyard with a mountain behind", caption: "Towers and courtyard", aspectRatio: "16/9", status: "approved" },
+        { id: "nakhal-gallery-approach", type: "image", src: "/images/projects/nakhal-fort/nakhal-fort-valley-approach.jpg", alt: "Approach to the fort across the green valley floor", caption: "Approach from the valley", aspectRatio: "16/9", status: "approved" },
+      ],
     },
     nextSlug: "remal-park"
   },

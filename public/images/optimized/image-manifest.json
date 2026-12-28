@@ -2305,6 +2305,798 @@
       ]
     }
   },
+  "/images/projects/nakhal-fort/nakhal-fort-aerial-courtyard.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-640.avif",
+          "width": 640,
+          "bytes": 50561
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-960.avif",
+          "width": 960,
+          "bytes": 102319
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-1280.avif",
+          "width": 1280,
+          "bytes": 163561
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-1440.avif",
+          "width": 1440,
+          "bytes": 199110
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-1920.avif",
+          "width": 1920,
+          "bytes": 317154
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-2560.avif",
+          "width": 2560,
+          "bytes": 509371
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-640.webp",
+          "width": 640,
+          "bytes": 40538
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-960.webp",
+          "width": 960,
+          "bytes": 81312
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-1280.webp",
+          "width": 1280,
+          "bytes": 129734
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-1440.webp",
+          "width": 1440,
+          "bytes": 154616
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-1920.webp",
+          "width": 1920,
+          "bytes": 246548
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-courtyard-2560.webp",
+          "width": 2560,
+          "bytes": 400446
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-aerial-wide.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-640.avif",
+          "width": 640,
+          "bytes": 44184
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-960.avif",
+          "width": 960,
+          "bytes": 90215
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-1280.avif",
+          "width": 1280,
+          "bytes": 145386
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-1440.avif",
+          "width": 1440,
+          "bytes": 175969
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-1920.avif",
+          "width": 1920,
+          "bytes": 279693
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-2560.avif",
+          "width": 2560,
+          "bytes": 446305
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-640.webp",
+          "width": 640,
+          "bytes": 32826
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-960.webp",
+          "width": 960,
+          "bytes": 64290
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-1280.webp",
+          "width": 1280,
+          "bytes": 107410
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-1440.webp",
+          "width": 1440,
+          "bytes": 125820
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-1920.webp",
+          "width": 1920,
+          "bytes": 201752
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-aerial-wide-2560.webp",
+          "width": 2560,
+          "bytes": 331762
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-courtyard-cannon.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-640.avif",
+          "width": 640,
+          "bytes": 29127
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-960.avif",
+          "width": 960,
+          "bytes": 54433
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-1280.avif",
+          "width": 1280,
+          "bytes": 84430
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-1440.avif",
+          "width": 1440,
+          "bytes": 99844
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-1920.avif",
+          "width": 1920,
+          "bytes": 154743
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-2560.avif",
+          "width": 2560,
+          "bytes": 239246
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-640.webp",
+          "width": 640,
+          "bytes": 21610
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-960.webp",
+          "width": 960,
+          "bytes": 41310
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-1280.webp",
+          "width": 1280,
+          "bytes": 64976
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-1440.webp",
+          "width": 1440,
+          "bytes": 77762
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-1920.webp",
+          "width": 1920,
+          "bytes": 119928
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-courtyard-cannon-2560.webp",
+          "width": 2560,
+          "bytes": 190332
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-inner-passage.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-640.avif",
+          "width": 640,
+          "bytes": 24018
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-960.avif",
+          "width": 960,
+          "bytes": 44172
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-1280.avif",
+          "width": 1280,
+          "bytes": 69635
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-1440.avif",
+          "width": 1440,
+          "bytes": 80834
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-1920.avif",
+          "width": 1920,
+          "bytes": 127003
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-2560.avif",
+          "width": 2560,
+          "bytes": 199579
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-640.webp",
+          "width": 640,
+          "bytes": 19102
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-960.webp",
+          "width": 960,
+          "bytes": 34658
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-1280.webp",
+          "width": 1280,
+          "bytes": 50420
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-1440.webp",
+          "width": 1440,
+          "bytes": 61078
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-1920.webp",
+          "width": 1920,
+          "bytes": 93610
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-inner-passage-2560.webp",
+          "width": 2560,
+          "bytes": 147872
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-masterplan-top-view.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-640.avif",
+          "width": 640,
+          "bytes": 44289
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-960.avif",
+          "width": 960,
+          "bytes": 82833
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-1280.avif",
+          "width": 1280,
+          "bytes": 126226
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-1440.avif",
+          "width": 1440,
+          "bytes": 149765
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-1920.avif",
+          "width": 1920,
+          "bytes": 231679
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-2560.avif",
+          "width": 2560,
+          "bytes": 366582
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-640.webp",
+          "width": 640,
+          "bytes": 37988
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-960.webp",
+          "width": 960,
+          "bytes": 68332
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-1280.webp",
+          "width": 1280,
+          "bytes": 101968
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-1440.webp",
+          "width": 1440,
+          "bytes": 120530
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-1920.webp",
+          "width": 1920,
+          "bytes": 184084
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-masterplan-top-view-2560.webp",
+          "width": 2560,
+          "bytes": 292018
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-palm-valley.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-640.avif",
+          "width": 640,
+          "bytes": 53092
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-960.avif",
+          "width": 960,
+          "bytes": 111057
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-1280.avif",
+          "width": 1280,
+          "bytes": 182467
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-1440.avif",
+          "width": 1440,
+          "bytes": 224796
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-1920.avif",
+          "width": 1920,
+          "bytes": 368699
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-2560.avif",
+          "width": 2560,
+          "bytes": 617880
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-640.webp",
+          "width": 640,
+          "bytes": 48778
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-960.webp",
+          "width": 960,
+          "bytes": 102360
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-1280.webp",
+          "width": 1280,
+          "bytes": 168370
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-1440.webp",
+          "width": 1440,
+          "bytes": 206702
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-1920.webp",
+          "width": 1920,
+          "bytes": 338438
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-palm-valley-2560.webp",
+          "width": 2560,
+          "bytes": 566680
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-rock-base.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-640.avif",
+          "width": 640,
+          "bytes": 26470
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-960.avif",
+          "width": 960,
+          "bytes": 52453
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-1280.avif",
+          "width": 1280,
+          "bytes": 85472
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-1440.avif",
+          "width": 1440,
+          "bytes": 104793
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-1920.avif",
+          "width": 1920,
+          "bytes": 172540
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-2560.avif",
+          "width": 2560,
+          "bytes": 291132
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-640.webp",
+          "width": 640,
+          "bytes": 21248
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-960.webp",
+          "width": 960,
+          "bytes": 42612
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-1280.webp",
+          "width": 1280,
+          "bytes": 68068
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-1440.webp",
+          "width": 1440,
+          "bytes": 83774
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-1920.webp",
+          "width": 1920,
+          "bytes": 136706
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-rock-base-2560.webp",
+          "width": 2560,
+          "bytes": 233510
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-round-tower.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-640.avif",
+          "width": 640,
+          "bytes": 31127
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-960.avif",
+          "width": 960,
+          "bytes": 59759
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-1280.avif",
+          "width": 1280,
+          "bytes": 94230
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-1440.avif",
+          "width": 1440,
+          "bytes": 113084
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-1920.avif",
+          "width": 1920,
+          "bytes": 175610
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-2560.avif",
+          "width": 2560,
+          "bytes": 271754
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-640.webp",
+          "width": 640,
+          "bytes": 25768
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-960.webp",
+          "width": 960,
+          "bytes": 49318
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-1280.webp",
+          "width": 1280,
+          "bytes": 76160
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-1440.webp",
+          "width": 1440,
+          "bytes": 92568
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-1920.webp",
+          "width": 1920,
+          "bytes": 140308
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-round-tower-2560.webp",
+          "width": 2560,
+          "bytes": 219858
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-tower-flag.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-640.avif",
+          "width": 640,
+          "bytes": 27946
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-960.avif",
+          "width": 960,
+          "bytes": 52206
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-1280.avif",
+          "width": 1280,
+          "bytes": 80506
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-1440.avif",
+          "width": 1440,
+          "bytes": 94622
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-1920.avif",
+          "width": 1920,
+          "bytes": 146567
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-2560.avif",
+          "width": 2560,
+          "bytes": 223605
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-640.webp",
+          "width": 640,
+          "bytes": 21152
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-960.webp",
+          "width": 960,
+          "bytes": 39188
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-1280.webp",
+          "width": 1280,
+          "bytes": 59924
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-1440.webp",
+          "width": 1440,
+          "bytes": 71756
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-1920.webp",
+          "width": 1920,
+          "bytes": 111688
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-tower-flag-2560.webp",
+          "width": 2560,
+          "bytes": 173694
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-towers-courtyard.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-640.avif",
+          "width": 640,
+          "bytes": 35575
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-960.avif",
+          "width": 960,
+          "bytes": 71553
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-1280.avif",
+          "width": 1280,
+          "bytes": 116413
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-1440.avif",
+          "width": 1440,
+          "bytes": 142643
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-1920.avif",
+          "width": 1920,
+          "bytes": 232010
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-2560.avif",
+          "width": 2560,
+          "bytes": 377855
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-640.webp",
+          "width": 640,
+          "bytes": 28226
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-960.webp",
+          "width": 960,
+          "bytes": 56834
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-1280.webp",
+          "width": 1280,
+          "bytes": 92150
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-1440.webp",
+          "width": 1440,
+          "bytes": 113010
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-1920.webp",
+          "width": 1920,
+          "bytes": 178196
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-towers-courtyard-2560.webp",
+          "width": 2560,
+          "bytes": 297622
+        }
+      ]
+    }
+  },
+  "/images/projects/nakhal-fort/nakhal-fort-valley-approach.jpg": {
+    "width": 2560,
+    "height": 1440,
+    "hasAlpha": false,
+    "category": "A — Critical / LCP",
+    "variants": {
+      "avif": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-640.avif",
+          "width": 640,
+          "bytes": 34588
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-960.avif",
+          "width": 960,
+          "bytes": 69766
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-1280.avif",
+          "width": 1280,
+          "bytes": 113430
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-1440.avif",
+          "width": 1440,
+          "bytes": 138864
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-1920.avif",
+          "width": 1920,
+          "bytes": 225279
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-2560.avif",
+          "width": 2560,
+          "bytes": 367266
+        }
+      ],
+      "webp": [
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-640.webp",
+          "width": 640,
+          "bytes": 28476
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-960.webp",
+          "width": 960,
+          "bytes": 57974
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-1280.webp",
+          "width": 1280,
+          "bytes": 95656
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-1440.webp",
+          "width": 1440,
+          "bytes": 116882
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-1920.webp",
+          "width": 1920,
+          "bytes": 183378
+        },
+        {
+          "src": "/images/optimized/projects/nakhal-fort/nakhal-fort-valley-approach-2560.webp",
+          "width": 2560,
+          "bytes": 308406
+        }
+      ]
+    }
+  },
   "/images/projects/remal-park/remal-park.jpg": {
     "width": 1200,
     "height": 896,

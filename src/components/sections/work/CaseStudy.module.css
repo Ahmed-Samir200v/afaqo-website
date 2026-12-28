@@ -2980,3 +2980,25 @@
     transform: none !important;
   }
 }
+
+/* A titled film keeps its full frame at every width */
+.heroFilmMedia {
+  aspect-ratio: 16 / 9;
+}
+
+.heroFilmMedia .mediaVideo {
+  object-fit: contain;
+}
+
+/* Right-aligned media keeps the wide column, mirrored from the left-aligned rows */
+@media (min-width: 900px) {
+  .mediaProcessRow.mediaRight {
+    grid-template-columns: minmax(250px, 0.58fr) minmax(0, 1.42fr);
+  }
+}
+
+@media (min-width: 1800px) {
+  .mediaProcessRow.mediaRight {
+    grid-template-columns: minmax(300px, 0.44fr) minmax(0, 1.56fr);
+  }
+}
